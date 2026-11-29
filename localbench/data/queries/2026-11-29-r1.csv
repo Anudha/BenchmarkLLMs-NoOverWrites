@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+9e9543a65e0a,2026-11-29-r1,2026-11-29,coffee_shops,coffee_shop,"What is the official website of BYND Coffee Bar, the coffee shop in Toronto?",website,natural,fresh,toronto
+113c316f95f7,2026-11-29-r1,2026-11-29,coffee_shops,coffee_shop,What is the street address of the coffee shop Fix Coffee + Bikes in Toronto?,address,natural,fresh,toronto
+2a3730ce7761,2026-11-29-r1,2026-11-29,coffee_shops,coffee_shop,What is the phone number for Bloom Cafe on Yonge Street in Toronto?,phone,natural,stable,toronto
+1ca78296f362,2026-11-29-r1,2026-11-29,coffee_shops,coffee_shop,Which coffee shop is located at 1-2 Trinity Street in Dublin?,name,natural,stable,dublin
+c3625614e220,2026-11-29-r1,2026-11-29,coffee_shops,coffee_shop,What is the street address of the coffee shop Taste Texture in Sydney?,address,natural,stable,sydney
+63b42f099f83,2026-11-29-r1,2026-11-29,coffee_shops,coffee_shop,"What is the official website of Fossix coffee, the coffee shop in Sydney?",website,natural,stable,sydney
+325030734e3f,2026-11-29-r1,2026-11-29,coffee_shops,coffee_shop,Which coffee shop is located at 34A Redfern Street in Sydney?,name,natural,stable,sydney
+0a143b3c213f,2026-11-29-r1,2026-11-29,grocery_produce,grocery_store,Which grocery store is located at 650 Queens Quay West in Toronto?,name,natural,fresh,toronto
+8bea385a2f2d,2026-11-29-r1,2026-11-29,grocery_produce,grocery_store,What is the phone number for Thiên Thanh Market on South 10th Street in San Jose?,phone,natural,fresh,san_jose
+23548722e400,2026-11-29-r1,2026-11-29,grocery_produce,grocery_store,"What is the official website of Faubourg Fresh Market, the grocery store in New Orleans?",website,natural,stable,new_orleans
+1f3312ae964f,2026-11-29-r1,2026-11-29,grocery_produce,grocery_store,What is the street address of the grocery store Fiesta Farms in Toronto?,address,natural,stable,toronto
+9e2b798e4707,2026-11-29-r1,2026-11-29,grocery_produce,grocery_store,"What is the official website of Coreana Supermarket, the grocery store in Dublin?",website,natural,stable,dublin
+2e6a5126da6e,2026-11-29-r1,2026-11-29,grocery_produce,produce_market,Which produce market is located at 564 Queen Street West in Toronto?,name,natural,stable,toronto
+0b60eb96a272,2026-11-29-r1,2026-11-29,grocery_produce,produce_market,What is the street address of the produce market Ayla foods in Dublin?,address,natural,stable,dublin
+621fc3803431,2026-11-29-r1,2026-11-29,bike_trails,bike_route,How long is the Moore Park – Paddington bike trail near Sydney?,length,natural,fresh,sydney
+374debcb1295,2026-11-29-r1,2026-11-29,bike_trails,bike_route,How long is the Los Gatos Creek Trail bike trail near San Jose?,length,natural,fresh,san_jose
+d686693cc539,2026-11-29-r1,2026-11-29,bike_trails,bike_path,"Is the Harbour Bridge Cycleway bike trail near Sydney paved, gravel, or dirt?",surface,natural,stable,sydney
+c8558bb10a99,2026-11-29-r1,2026-11-29,bike_trails,bike_path,"Is the David Balfour Park Trail bike trail near Toronto paved, gravel, or dirt?",surface,natural,stable,toronto
+d6d3378e2c55,2026-11-29-r1,2026-11-29,bike_trails,bike_route,Which organization operates or maintains the Dundas bike trail near Toronto?,operator,natural,stable,toronto
+d6fc596d1951,2026-11-29-r1,2026-11-29,bike_trails,bike_route,Which organization operates or maintains the Baptist & Crown bike trail near Sydney?,operator,natural,stable,sydney
