@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+fc96dfa3ce0a,2026-12-02-r1,2026-12-02,coffee_shops,coffee_shop,"What is the official website of Nordstrom eBar, the coffee shop in Seattle?",website,natural,fresh,seattle
+6aca337a6f34,2026-12-02-r1,2026-12-02,coffee_shops,coffee_shop,What is the phone number for CaffeUmbria on Olive Way in Seattle?,phone,natural,fresh,seattle
+f6498bb1e44e,2026-12-02-r1,2026-12-02,coffee_shops,coffee_shop,What is the street address of the coffee shop C4U Cafe in Vancouver?,address,natural,stable,vancouver
+2f54a8d120f3,2026-12-02-r1,2026-12-02,coffee_shops,coffee_shop,Which coffee shop is located at 711 3rd Avenue in Seattle?,name,natural,stable,seattle
+b349ac8b07f6,2026-12-02-r1,2026-12-02,coffee_shops,coffee_shop,"What is the official website of Propeller Coffee Co., the coffee shop in Toronto?",website,natural,stable,toronto
+88c0f4e1182a,2026-12-02-r1,2026-12-02,coffee_shops,coffee_shop,What is the street address of the coffee shop Chapter 72 in London?,address,natural,stable,london
+683f322610d1,2026-12-02-r1,2026-12-02,coffee_shops,coffee_shop,Which coffee shop is located at 75 Jarvis Street in Toronto?,name,natural,stable,toronto
+e8ff42f6b1b1,2026-12-02-r1,2026-12-02,grocery_produce,grocery_store,Which grocery store is located at 52-56 Kingsland Road in London?,name,natural,fresh,london
+679b798fa000,2026-12-02-r1,2026-12-02,grocery_produce,grocery_store,"What is the official website of Copanema NYC, the grocery store in New York?",website,natural,fresh,new_york
+f6923abb818d,2026-12-02-r1,2026-12-02,grocery_produce,grocery_store,What is the street address of the grocery store Mayuri International Foods in Seattle?,address,natural,stable,seattle
+e6d4aeb47ca2,2026-12-02-r1,2026-12-02,grocery_produce,grocery_store,What is the phone number for Partridges on Gloucester Road in London?,phone,natural,stable,london
+f80703c990d8,2026-12-02-r1,2026-12-02,grocery_produce,grocery_store,"What is the official website of Marché Leo's, the grocery store in Toronto?",website,natural,stable,toronto
+59b2b34cbbb1,2026-12-02-r1,2026-12-02,grocery_produce,produce_market,Which produce market is located at 6405 32nd Avenue Northwest in Seattle?,name,natural,stable,seattle
+a77ffdf366c8,2026-12-02-r1,2026-12-02,grocery_produce,grocery_store,What is the street address of the grocery store Mulberry Market in New York?,address,natural,stable,new_york
+3b4ee8e86fb2,2026-12-02-r1,2026-12-02,bike_trails,bike_route,How long is the Queens Waterfront Greenway bike trail near New York?,length,natural,fresh,new_york
+65b6b8f11b8f,2026-12-02-r1,2026-12-02,bike_trails,bike_path,"Is the NB Stanley Park Causeway Bike Route bike trail near Vancouver paved, gravel, or dirt?",surface,natural,fresh,vancouver
+6f9af81e09c2,2026-12-02-r1,2026-12-02,bike_trails,bike_route,Which bike trail runs from 57th Street to 42nd Street near New York?,name,natural,stable,new_york
+11a82dc16988,2026-12-02-r1,2026-12-02,bike_trails,bike_route,How long is the Macombs Road bike trail near New York?,length,natural,stable,new_york
+a1dce80f19ee,2026-12-02-r1,2026-12-02,bike_trails,bike_path,"Is the I 90 Trail bike trail near Seattle paved, gravel, or dirt?",surface,natural,stable,seattle
+dccd3d43e9e1,2026-12-02-r1,2026-12-02,bike_trails,bike_route,How long is the Cambie Bridge Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
