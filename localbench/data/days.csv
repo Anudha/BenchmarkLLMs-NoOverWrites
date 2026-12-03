@@ -83,3 +83,6 @@ run_id,date,vertical,n_queries,n_fresh,pool_stable,pool_fresh,fields,cities
 2026-12-02-r1,2026-12-02,coffee_shops,7,2,1434,118,address:2;name:2;phone:1;website:2,seattle;toronto;vancouver;london;new_york;singapore
 2026-12-02-r1,2026-12-02,grocery_produce,7,2,206,10,address:2;name:2;phone:1;website:2,seattle;toronto;vancouver;london;new_york;singapore
 2026-12-02-r1,2026-12-02,bike_trails,6,2,360,61,length:3;name:1;surface:2,seattle;toronto;vancouver;london;new_york;singapore
+2026-12-03-r1,2026-12-03,coffee_shops,7,2,715,85,address:2;name:1;phone:2;website:2,vancouver;denver;london;boston;san_francisco;seattle
+2026-12-03-r1,2026-12-03,grocery_produce,6,2,89,8,address:2;name:2;phone:1;website:1,vancouver;denver;london;boston;san_francisco;seattle
+2026-12-03-r1,2026-12-03,bike_trails,7,2,217,35,length:5;surface:2,vancouver;denver;london;boston;san_francisco;seattle

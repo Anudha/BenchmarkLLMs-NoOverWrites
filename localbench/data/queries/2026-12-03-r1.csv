@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+60b6e6b92211,2026-12-03-r1,2026-12-03,coffee_shops,coffee_shop,What is the street address of the coffee shop Raised Doughnuts in Seattle?,address,natural,fresh,seattle
+7dbc356f9ba9,2026-12-03-r1,2026-12-03,coffee_shops,coffee_shop,Which coffee shop is located at 2335 3rd Street in San Francisco?,name,natural,fresh,san_francisco
+70bcb9933d1e,2026-12-03-r1,2026-12-03,coffee_shops,coffee_shop,"What is the official website of Jelly Cafe, the coffee shop in Denver?",website,natural,stable,denver
+b6b769c4b9cf,2026-12-03-r1,2026-12-03,coffee_shops,coffee_shop,What is the street address of the coffee shop Oxbow in Seattle?,address,natural,stable,seattle
+5d6d583ebdb6,2026-12-03-r1,2026-12-03,coffee_shops,coffee_shop,What is the phone number for Bay Cafe on West Nickerson Street in Seattle?,phone,natural,stable,seattle
+507fa9fd5cc1,2026-12-03-r1,2026-12-03,coffee_shops,coffee_shop,"What is the official website of Whisk Matcha Cafe, the coffee shop in Vancouver?",website,natural,stable,vancouver
+1152cfb26c56,2026-12-03-r1,2026-12-03,coffee_shops,coffee_shop,What is the phone number for Hideaway Cafe on Jones Street in San Francisco?,phone,natural,stable,san_francisco
+36932a9c9bad,2026-12-03-r1,2026-12-03,grocery_produce,produce_market,What is the street address of the produce market Boston Microgreens in South Boston?,address,natural,fresh,boston
+56d848a1d203,2026-12-03-r1,2026-12-03,grocery_produce,grocery_store,What is the phone number for Dan's Belltown Grocery on 3rd Avenue in Seattle?,phone,natural,fresh,seattle
+c7c15e517f07,2026-12-03-r1,2026-12-03,grocery_produce,grocery_store,Which grocery store is located at 4416 Fremont Avenue North in Seattle?,name,natural,stable,seattle
+005dbd9f6121,2026-12-03-r1,2026-12-03,grocery_produce,grocery_store,"What is the official website of Lam's Seafood Market, the grocery store in Seattle?",website,natural,stable,seattle
+29dab3d8a0b1,2026-12-03-r1,2026-12-03,grocery_produce,grocery_store,What is the street address of the grocery store Foodie's Market in Boston?,address,natural,stable,boston
+bdb35d88e21c,2026-12-03-r1,2026-12-03,grocery_produce,grocery_store,Which grocery store is located at 1616 Ocean Avenue in San Francisco?,name,natural,stable,san_francisco
+3e5cd4ce582d,2026-12-03-r1,2026-12-03,bike_trails,bike_route,How long is the Seaside Greenway bike trail near Vancouver?,length,natural,fresh,vancouver
+f0dbaa1f1f94,2026-12-03-r1,2026-12-03,bike_trails,bike_path,"Is the 20th Street Multi-Use Path bike trail near Denver paved, gravel, or dirt?",surface,natural,fresh,denver
+4653e27dd159,2026-12-03-r1,2026-12-03,bike_trails,bike_route,How long is the East Boston Greenway bike trail near Boston?,length,natural,stable,boston
+bdf96879ae90,2026-12-03-r1,2026-12-03,bike_trails,bike_route,How long is the Cycleway 55 bike trail near London?,length,natural,stable,london
+088ca9789aa7,2026-12-03-r1,2026-12-03,bike_trails,bike_route,How long is the Cycleway 20 bike trail near London?,length,natural,stable,london
+7bce05d7ee98,2026-12-03-r1,2026-12-03,bike_trails,bike_route,How long is the Mountains to Sound bike trail near Seattle?,length,natural,stable,seattle
+70c8cda2f270,2026-12-03-r1,2026-12-03,bike_trails,bike_path,"Is the Green Lake Trail bike trail near Seattle paved, gravel, or dirt?",surface,natural,stable,seattle
