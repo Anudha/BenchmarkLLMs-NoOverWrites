@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+9ebbdca80040,2026-12-04-r1,2026-12-04,coffee_shops,coffee_shop,What is the street address of the coffee shop Linea Coffee Roasting in San Francisco?,address,natural,fresh,san_francisco
+9f4c42a96b24,2026-12-04-r1,2026-12-04,coffee_shops,coffee_shop,Which coffee shop is located at 2460 Western Avenue in Seattle?,name,natural,fresh,seattle
+80de5ea5b0bb,2026-12-04-r1,2026-12-04,coffee_shops,coffee_shop,"What is the official website of Gula, the coffee shop in Paris?",website,natural,stable,paris
+45c2b6172b52,2026-12-04-r1,2026-12-04,coffee_shops,coffee_shop,What is the street address of the coffee shop Flywheel Coffee in San Francisco?,address,natural,stable,san_francisco
+ff4ad6e17599,2026-12-04-r1,2026-12-04,coffee_shops,coffee_shop,Which coffee shop is located at 3717 Balboa Street in San Francisco?,name,natural,stable,san_francisco
+cace9f305dde,2026-12-04-r1,2026-12-04,coffee_shops,coffee_shop,What is the phone number for Joy's Place on Post Street in San Francisco?,phone,natural,stable,san_francisco
+a46de14b1a96,2026-12-04-r1,2026-12-04,coffee_shops,coffee_shop,"What is the official website of Pegasus Coffee, the coffee shop in Seattle?",website,natural,stable,seattle
+4bcf7b20d484,2026-12-04-r1,2026-12-04,grocery_produce,grocery_store,"What is the official website of Dan's Belltown Grocery, the grocery store in Seattle?",website,natural,fresh,seattle
+1f026f62054a,2026-12-04-r1,2026-12-04,grocery_produce,grocery_store,Which grocery store is located at 860 Divisadero Street in San Francisco?,name,natural,fresh,san_francisco
+28ae8dd4fe9f,2026-12-04-r1,2026-12-04,grocery_produce,grocery_store,What is the phone number for Marketime Foods on Fremont Avenue North in Seattle?,phone,natural,stable,seattle
+0e08f0309cbc,2026-12-04-r1,2026-12-04,grocery_produce,farm_stand,What is the street address of the farm stand Farmer's in New Orleans?,address,natural,stable,new_orleans
+0bbf0517e13a,2026-12-04-r1,2026-12-04,grocery_produce,produce_market,Which produce market is located at 75 Rue du Chemin Vert in Paris 11eme Arrondissement?,name,natural,stable,paris
+f56482726a91,2026-12-04-r1,2026-12-04,grocery_produce,grocery_store,"What is the official website of Honest to Goodness, the grocery store in Sydney?",website,natural,stable,sydney
+a2e6306ba9c8,2026-12-04-r1,2026-12-04,grocery_produce,farm_stand,What is the phone number for Local Yokels on 5th Avenue Northeast in Seattle?,phone,natural,stable,seattle
+3d650e4d86a6,2026-12-04-r1,2026-12-04,bike_trails,bike_path,"Is the Summer Street bike trail near Boston paved, gravel, or dirt?",surface,natural,fresh,boston
+dd86104f3ec4,2026-12-04-r1,2026-12-04,bike_trails,bike_route,How long is the City - Concord bike trail near Sydney?,length,natural,fresh,sydney
+aeddda1631e0,2026-12-04-r1,2026-12-04,bike_trails,bike_path,"Is the Golden Gate Bridge West Sidewalk bike trail near San Francisco paved, gravel, or dirt?",surface,natural,stable,san_francisco
+17d8a49ff9e4,2026-12-04-r1,2026-12-04,bike_trails,bike_path,How long is the Green Lake Cycle Path bike trail near Seattle?,length,natural,stable,seattle
+c787e1b6db5d,2026-12-04-r1,2026-12-04,bike_trails,bike_route,How long is the Charles River - Minuteman Path bike trail near Boston?,length,natural,stable,boston
+1ad465f8477b,2026-12-04-r1,2026-12-04,bike_trails,bike_path,"Is the Vassar Street bike trail near Boston paved, gravel, or dirt?",surface,natural,stable,boston
