@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+0949781e728d,2026-12-05-r1,2026-12-05,coffee_shops,coffee_shop,What is the phone number for Dué Market on Esplanade Avenue in New Orleans?,phone,natural,fresh,new_orleans
+5a454a776b92,2026-12-05-r1,2026-12-05,coffee_shops,coffee_shop,What is the street address of the coffee shop Attakai in Melbourne?,address,natural,fresh,melbourne
+8115a1752653,2026-12-05-r1,2026-12-05,coffee_shops,coffee_shop,"What is the official website of Maverick, the coffee shop in Melbourne?",website,natural,stable,melbourne
+33b375bb1af3,2026-12-05-r1,2026-12-05,coffee_shops,coffee_shop,Which coffee shop is located at 121 Johnston Street in Melbourne?,name,natural,stable,melbourne
+484ccb26fea6,2026-12-05-r1,2026-12-05,coffee_shops,coffee_shop,"What is the official website of Proud Mary, the coffee shop in Melbourne?",website,natural,stable,melbourne
+ca149d44b885,2026-12-05-r1,2026-12-05,coffee_shops,coffee_shop,Which coffee shop is located at 9 Errol Street in Melbourne?,name,natural,stable,melbourne
+37490b83b475,2026-12-05-r1,2026-12-05,coffee_shops,coffee_shop,What is the phone number for Bowery to Williamsburg on Oliver Lane in Melbourne?,phone,natural,stable,melbourne
+e2750bc51515,2026-12-05-r1,2026-12-05,grocery_produce,grocery_store,What is the street address of the grocery store Organic Wholefoods in Melbourne?,address,natural,stable,melbourne
+70fd0868f3b7,2026-12-05-r1,2026-12-05,grocery_produce,farm_stand,Which farm stand is located at 519 Hagan Ave in New Orleans?,name,natural,stable,new_orleans
+caea39395b16,2026-12-05-r1,2026-12-05,grocery_produce,grocery_store,"What is the official website of New Orleans Food Co-op, the grocery store in New Orleans?",website,natural,stable,new_orleans
+e7e52433755f,2026-12-05-r1,2026-12-05,grocery_produce,grocery_store,"What is the official website of Faubourg Fresh Market, the grocery store in New Orleans?",website,natural,stable,new_orleans
+0867fa126751,2026-12-05-r1,2026-12-05,grocery_produce,grocery_store,What is the phone number for Cheaper Buy Miles on Johnston Street in Melbourne?,phone,natural,stable,melbourne
+deb6e0c3b9b3,2026-12-05-r1,2026-12-05,grocery_produce,grocery_store,What is the phone number for Casa Iberica on Johnston Street in Melbourne?,phone,natural,stable,melbourne
+aece722e5690,2026-12-05-r1,2026-12-05,bike_trails,bike_route,How long is the RR1: Wannsee-Route bike trail near Berlin?,length,natural,fresh,berlin
+311921e12ab8,2026-12-05-r1,2026-12-05,bike_trails,bike_route,How long is the RR10 - Eichwalde-Route bike trail near Berlin?,length,natural,fresh,berlin
+b03036d3f8cb,2026-12-05-r1,2026-12-05,bike_trails,bike_route,How long is the Waterfront Road Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
+5fe99175768f,2026-12-05-r1,2026-12-05,bike_trails,bike_route,How long is the North Seattle Greenway bike trail near Seattle?,length,natural,stable,seattle
+310f7cfeaa2d,2026-12-05-r1,2026-12-05,bike_trails,bike_path,"Is the Seaside Greenway - False Creek South bike trail near Vancouver paved, gravel, or dirt?",surface,natural,stable,vancouver
+64f3494a6c9f,2026-12-05-r1,2026-12-05,bike_trails,bike_path,"Is the Swinemünder Straße bike trail near Berlin paved, gravel, or dirt?",surface,natural,stable,berlin
+db59a63ff467,2026-12-05-r1,2026-12-05,bike_trails,bike_route,How long is the Beacon Hill Greenway bike trail near Seattle?,length,natural,stable,seattle
