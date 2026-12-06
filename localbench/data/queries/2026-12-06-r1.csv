@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+e69ee8a7f542,2026-12-06-r1,2026-12-06,coffee_shops,coffee_shop,"What is the official website of Centro Coffe, the coffee shop in Austin?",website,natural,fresh,austin
+586b4bbf33ec,2026-12-06-r1,2026-12-06,coffee_shops,coffee_shop,Which coffee shop is located at 309 East 21st Street in Austin?,name,natural,fresh,austin
+7fc1255db07f,2026-12-06-r1,2026-12-06,coffee_shops,coffee_shop,What is the street address of the coffee shop Satsuma Café in New Orleans?,address,natural,stable,new_orleans
+35917586c084,2026-12-06-r1,2026-12-06,coffee_shops,coffee_shop,What is the phone number for Noun on Glencoe Avenue in Marina del Rey?,phone,natural,stable,los_angeles
+5f5096a9dbe6,2026-12-06-r1,2026-12-06,coffee_shops,coffee_shop,Which coffee shop is located at 727 North Broadway in Los Angeles?,name,natural,stable,los_angeles
+64c27df9d06e,2026-12-06-r1,2026-12-06,coffee_shops,coffee_shop,What is the phone number for Oakberry Acai on Sunset Boulevard in Los Angeles?,phone,natural,stable,los_angeles
+03b0047382c2,2026-12-06-r1,2026-12-06,coffee_shops,coffee_shop,"What is the official website of Spl. Coffee, the coffee shop in Los Angeles?",website,natural,stable,los_angeles
+9a997805fa65,2026-12-06-r1,2026-12-06,grocery_produce,grocery_store,What is the phone number for Little Tokyo Market Place on South Alameda Street in Los Angeles?,phone,natural,stable,los_angeles
+1aca2d1908e4,2026-12-06-r1,2026-12-06,grocery_produce,produce_market,What is the street address of the produce market Cookbook in Los Angeles?,address,natural,stable,los_angeles
+05233776fbbf,2026-12-06-r1,2026-12-06,grocery_produce,grocery_store,Which grocery store is located at 3334 West 8th Street in Los Angeles?,name,natural,stable,los_angeles
+58c3d86142d3,2026-12-06-r1,2026-12-06,grocery_produce,farm_stand,"What is the official website of Casper Fermentables, the farm stand in Austin?",website,natural,stable,austin
+050358e75117,2026-12-06-r1,2026-12-06,grocery_produce,farm_stand,Which farm stand is located at 5730 Crenshaw Boulevard in Los Angeles?,name,natural,stable,los_angeles
+939201511241,2026-12-06-r1,2026-12-06,grocery_produce,grocery_store,What is the street address of the grocery store Koryo Mart in Singapore?,address,natural,stable,singapore
+68aeada3799f,2026-12-06-r1,2026-12-06,bike_trails,bike_route,How long is the Alexandra Park Connector bike trail near Singapore?,length,natural,fresh,singapore
+20c283286ea0,2026-12-06-r1,2026-12-06,bike_trails,bike_path,"Is the Presidio Promenade bike trail near San Francisco paved, gravel, or dirt?",surface,natural,fresh,san_francisco
+185d7ceac4b3,2026-12-06-r1,2026-12-06,bike_trails,bike_path,"Is the Townsend Street bike trail near San Francisco paved, gravel, or dirt?",surface,natural,stable,san_francisco
+1c4f27046889,2026-12-06-r1,2026-12-06,bike_trails,bike_path,How long is the Ceintuurbaan bike trail near Amsterdam?,length,natural,stable,amsterdam
+71fb39cdb228,2026-12-06-r1,2026-12-06,bike_trails,bike_path,How long is the Montlake Drive bike trail near Los Angeles?,length,natural,stable,los_angeles
+f2d078e0eb67,2026-12-06-r1,2026-12-06,bike_trails,bike_path,"Is the Arroyo Seco Bike Path bike trail near Los Angeles paved, gravel, or dirt?",surface,natural,stable,los_angeles
+87483b21142f,2026-12-06-r1,2026-12-06,bike_trails,bike_path,How long is the Ringdijk bike trail near Amsterdam?,length,natural,stable,amsterdam
