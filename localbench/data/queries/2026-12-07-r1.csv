@@ -1,0 +1,7 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+e6074030c586,2026-12-07-r1,2026-12-07,bike_trails,bike_path,How long is the Mile End Road bike trail near London?,length,natural,fresh,london
+da7d7f02ed30,2026-12-07-r1,2026-12-07,bike_trails,bike_path,Which organization operates or maintains the Grays Ferry Crescent bike trail near Philadelphia?,operator,natural,fresh,philadelphia
+7649eb5306c3,2026-12-07-r1,2026-12-07,bike_trails,bike_route,How long is the Capitol Hill to U-District bike trail near Seattle?,length,natural,stable,seattle
+7fe31b1ef83f,2026-12-07-r1,2026-12-07,bike_trails,bike_path,"Is the 4th Avenue Cycletrack bike trail near Seattle paved, gravel, or dirt?",surface,natural,stable,seattle
+1ebda23e08b7,2026-12-07-r1,2026-12-07,bike_trails,bike_route,How long is the BicyclePA Route E bike trail near Philadelphia?,length,natural,stable,philadelphia
+58b6891faf66,2026-12-07-r1,2026-12-07,bike_trails,bike_route,How long is the Highway 87 Bikeway bike trail near San Jose?,length,natural,stable,san_jose

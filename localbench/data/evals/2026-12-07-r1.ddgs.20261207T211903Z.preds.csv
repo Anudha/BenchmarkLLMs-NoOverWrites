@@ -1,0 +1,7 @@
+query_id,engine,kind,rank,url,title,snippet,answer,error,latency_s
+e6074030c586,ddgs,error,,,,,,DDGSException: No results found.,0.295
+da7d7f02ed30,ddgs,error,,,,,,DDGSException: No results found.,0.059
+7649eb5306c3,ddgs,error,,,,,,DDGSException: No results found.,0.05
+7fe31b1ef83f,ddgs,error,,,,,,DDGSException: No results found.,0.059
+1ebda23e08b7,ddgs,error,,,,,,DDGSException: No results found.,0.059
+58b6891faf66,ddgs,error,,,,,,DDGSException: No results found.,0.08
