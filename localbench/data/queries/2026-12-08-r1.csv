@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+9dfe5c63e447,2026-12-08-r1,2026-12-08,coffee_shops,coffee_shop,What is the phone number for Jester Java on East 21st Street in Austin?,phone,natural,fresh,austin
+f6c6526a4fbe,2026-12-08-r1,2026-12-08,coffee_shops,coffee_shop,Which coffee shop is located at 426 St. Clarens Avenue in Toronto?,name,natural,fresh,toronto
+fd4ca3b980e8,2026-12-08-r1,2026-12-08,coffee_shops,coffee_shop,What is the street address of the coffee shop Le Beau in Toronto?,address,natural,stable,toronto
+ff2d1c98c244,2026-12-08-r1,2026-12-08,coffee_shops,coffee_shop,"What is the official website of Coffee Tree, the coffee shop in Seattle?",website,natural,stable,seattle
+acdbedc65e3d,2026-12-08-r1,2026-12-08,coffee_shops,coffee_shop,What is the street address of the coffee shop Bequest Coffee Co in Seattle?,address,natural,stable,seattle
+a9e1d20c0c62,2026-12-08-r1,2026-12-08,coffee_shops,coffee_shop,What is the phone number for Lighthouse Roasters on North 43rd Street in Seattle?,phone,natural,stable,seattle
+659eacfc26df,2026-12-08-r1,2026-12-08,grocery_produce,grocery_store,What is the phone number for Little Basket on Queens Quay West in Toronto?,phone,natural,fresh,toronto
+628ec8bd3654,2026-12-08-r1,2026-12-08,grocery_produce,grocery_store,What is the street address of the grocery store Thiên Thanh Market in San Jose?,address,natural,fresh,san_jose
+1e595d084266,2026-12-08-r1,2026-12-08,grocery_produce,grocery_store,Which grocery store is located at 2372 Saint Claude Avenue in New Orleans?,name,natural,stable,new_orleans
+d070470e951b,2026-12-08-r1,2026-12-08,grocery_produce,grocery_store,"What is the official website of Lam's Seafood Market, the grocery store in Seattle?",website,natural,stable,seattle
+e3d69c17e8c8,2026-12-08-r1,2026-12-08,grocery_produce,grocery_store,Which grocery store is located at 450 Dupont Street in Toronto?,name,natural,stable,toronto
+3ebdf0e36343,2026-12-08-r1,2026-12-08,grocery_produce,grocery_store,What is the phone number for Bert's Red Apple Market on 41st Avenue East in Seattle?,phone,natural,stable,seattle
+403dba133740,2026-12-08-r1,2026-12-08,grocery_produce,grocery_store,What is the street address of the grocery store Fiesta Farms in Toronto?,address,natural,stable,toronto
+8fe4956f0ff4,2026-12-08-r1,2026-12-08,bike_trails,bike_route,How long is the 40 Mile Loop bike trail near Portland?,length,natural,fresh,portland
+19da252c3551,2026-12-08-r1,2026-12-08,bike_trails,bike_route,How long is the Willamette Greenway Trail bike trail near Portland?,length,natural,fresh,portland
+f8c163086e4e,2026-12-08-r1,2026-12-08,bike_trails,bike_route,How long is the North Michigan Neighborhood Greenway bike trail near Portland?,length,natural,stable,portland
+8fa2d6b0baf3,2026-12-08-r1,2026-12-08,bike_trails,bike_route,How long is the Bryant-Holman Connector bike trail near Portland?,length,natural,stable,portland
+b39f4b8f2487,2026-12-08-r1,2026-12-08,bike_trails,bike_path,"Is the North 10th Street bike trail near San Jose paved, gravel, or dirt?",surface,natural,stable,san_jose
+929163690ad2,2026-12-08-r1,2026-12-08,bike_trails,bike_route,How long is the Guadalupe River Trail bike trail near San Jose?,length,natural,stable,san_jose
+6c5c703d8f5d,2026-12-08-r1,2026-12-08,bike_trails,bike_route,How long is the Norman C. Francis Trail bike trail near New Orleans?,length,natural,stable,new_orleans
