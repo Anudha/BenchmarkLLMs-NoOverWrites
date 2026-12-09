@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+48dc0de9534e,2026-12-09-r1,2026-12-09,coffee_shops,coffee_shop,What is the phone number for Parker on 18th Street in San Francisco?,phone,natural,fresh,san_francisco
+c6f19d633e85,2026-12-09-r1,2026-12-09,coffee_shops,coffee_shop,What is the street address of the coffee shop Fulcrum Coffee in Seattle?,address,natural,fresh,seattle
+645cd86a97a1,2026-12-09-r1,2026-12-09,coffee_shops,coffee_shop,"What is the official website of Partisan, the coffee shop in Paris?",website,natural,stable,paris
+6babe7380eca,2026-12-09-r1,2026-12-09,coffee_shops,coffee_shop,Which coffee shop is located at 1200 6th Avenue in Seattle?,name,natural,stable,seattle
+9f7fad530415,2026-12-09-r1,2026-12-09,coffee_shops,coffee_shop,What is the street address of the coffee shop Sud Forno in Toronto?,address,natural,stable,toronto
+12051b824f69,2026-12-09-r1,2026-12-09,coffee_shops,coffee_shop,Which coffee shop is located at 1967 Yonge Street in Toronto?,name,natural,stable,toronto
+0bd1adb1b8ca,2026-12-09-r1,2026-12-09,coffee_shops,coffee_shop,What is the phone number for Le Rempart on Rue Saint-Antoine in Paris?,phone,natural,stable,paris
+4b7d129bf304,2026-12-09-r1,2026-12-09,grocery_produce,grocery_store,What is the street address of the grocery store Dan's Belltown Grocery in Seattle?,address,natural,fresh,seattle
+c44021e27dcd,2026-12-09-r1,2026-12-09,grocery_produce,grocery_store,What is the phone number for Little Basket on Queens Quay West in Toronto?,phone,natural,fresh,toronto
+bf128dece339,2026-12-09-r1,2026-12-09,grocery_produce,grocery_store,"What is the official website of Creeds, the grocery store in Toronto?",website,natural,stable,toronto
+a84a07b828d2,2026-12-09-r1,2026-12-09,grocery_produce,farm_stand,Which farm stand is located at 8416 5th Avenue Northeast in Seattle?,name,natural,stable,seattle
+f116823a0e5d,2026-12-09-r1,2026-12-09,grocery_produce,grocery_store,"What is the official website of Natural Foods, the grocery store in Toronto?",website,natural,stable,toronto
+6da2d559e9e2,2026-12-09-r1,2026-12-09,grocery_produce,grocery_store,Which grocery store is located at 555 Taraval Street in San Francisco?,name,natural,stable,san_francisco
+a111acfc00c0,2026-12-09-r1,2026-12-09,grocery_produce,produce_market,What is the street address of the produce market Frank's Quality Produce in Seattle?,address,natural,stable,seattle
+4eed504443a7,2026-12-09-r1,2026-12-09,bike_trails,bike_route,How long is the VIF V3 Parc des Expositions Villepinte / Claye-Souilly - Maurepas-La Verrière bike trail near Paris?,length,natural,fresh,paris
+d2848561df54,2026-12-09-r1,2026-12-09,bike_trails,bike_path,"Is the Park Boulevard Trail bike trail near San Francisco paved, gravel, or dirt?",surface,natural,fresh,san_francisco
+62818b3a4d15,2026-12-09-r1,2026-12-09,bike_trails,bike_route,How long is the Marina Promenade bike trail near Singapore?,length,natural,stable,singapore
+0b192d9cfb05,2026-12-09-r1,2026-12-09,bike_trails,bike_route,How long is the Beltline Trail bike trail near Toronto?,length,natural,stable,toronto
+d416ce67f48e,2026-12-09-r1,2026-12-09,bike_trails,bike_route,How long is the Réseau Express Vélo Rive Droite bike trail near Paris?,length,natural,stable,paris
+6436ea0fbb11,2026-12-09-r1,2026-12-09,bike_trails,bike_route,How long is the Wellesley bike trail near Toronto?,length,natural,stable,toronto
