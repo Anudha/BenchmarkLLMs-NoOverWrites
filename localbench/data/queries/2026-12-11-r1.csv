@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+c7d397ce3435,2026-12-11-r1,2026-12-11,coffee_shops,coffee_shop,Which coffee shop is located at 21 Staalstraat in Amsterdam?,name,natural,fresh,amsterdam
+85163a46870f,2026-12-11-r1,2026-12-11,coffee_shops,coffee_shop,"What is the official website of The Rookies, the coffee shop in Amsterdam?",website,natural,fresh,amsterdam
+d6717a3cf0e5,2026-12-11-r1,2026-12-11,coffee_shops,coffee_shop,What is the street address of the coffee shop Lorch & Söhne in Berlin?,address,natural,stable,berlin
+42db446f3005,2026-12-11-r1,2026-12-11,coffee_shops,coffee_shop,What is the phone number for Bluestone Lane on Sutter Street in San Francisco?,phone,natural,stable,san_francisco
+7901e9304997,2026-12-11-r1,2026-12-11,coffee_shops,coffee_shop,"What is the official website of Die Löffelei, the coffee shop in Berlin?",website,natural,stable,berlin
+3b3097895d30,2026-12-11-r1,2026-12-11,coffee_shops,coffee_shop,What is the phone number for Caféothèque de Paris on Rue de l'Hôtel de Ville in Paris?,phone,natural,stable,paris
+05ce7930505d,2026-12-11-r1,2026-12-11,coffee_shops,coffee_shop,What is the street address of the coffee shop Kafka in Vancouver?,address,natural,stable,vancouver
+b84cbafe2684,2026-12-11-r1,2026-12-11,grocery_produce,grocery_store,"What is the official website of Vegan Supply, the grocery store in Vancouver?",website,natural,fresh,vancouver
+fed073d09a4b,2026-12-11-r1,2026-12-11,grocery_produce,grocery_store,What is the street address of the grocery store Green Earth in San Francisco?,address,natural,fresh,san_francisco
+d0cbe18a0af8,2026-12-11-r1,2026-12-11,grocery_produce,grocery_store,Which grocery store is located at 2190 Union Street in San Francisco?,name,natural,stable,san_francisco
+06fa64384ab4,2026-12-11-r1,2026-12-11,grocery_produce,grocery_store,What is the phone number for Kutzner & Kutzner on Schönhauser Allee in Berlin?,phone,natural,stable,berlin
+209ad36932f5,2026-12-11-r1,2026-12-11,grocery_produce,grocery_store,What is the phone number for Canyon Market on Diamond Street in San Francisco?,phone,natural,stable,san_francisco
+61440cdd9645,2026-12-11-r1,2026-12-11,grocery_produce,grocery_store,What is the street address of the grocery store Little Plant Pantry in Amsterdam?,address,natural,stable,amsterdam
+a3fdc12c7804,2026-12-11-r1,2026-12-11,grocery_produce,grocery_store,Which grocery store is located at 1 Henriette-Herz-Platz in Berlin?,name,natural,stable,berlin
+eee82cb69321,2026-12-11-r1,2026-12-11,bike_trails,bike_path,How long is the Amsteldijk bike trail near Amsterdam?,length,natural,fresh,amsterdam
+7ab8e95ad295,2026-12-11-r1,2026-12-11,bike_trails,bike_route,What is the official website for the RR1: Wannsee-Route bike trail near Berlin?,website,natural,fresh,berlin
+64464ef2d7d1,2026-12-11-r1,2026-12-11,bike_trails,bike_path,"Is the Plantage Middenlaan bike trail near Amsterdam paved, gravel, or dirt?",surface,natural,stable,amsterdam
+703209429722,2026-12-11-r1,2026-12-11,bike_trails,bike_path,"Is the Townsend Street bike trail near San Francisco paved, gravel, or dirt?",surface,natural,stable,san_francisco
+d14d5a7531d6,2026-12-11-r1,2026-12-11,bike_trails,bike_route,How long is the Beatty Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
+8d21af00d8f8,2026-12-11-r1,2026-12-11,bike_trails,bike_route,How long is the Expo Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
