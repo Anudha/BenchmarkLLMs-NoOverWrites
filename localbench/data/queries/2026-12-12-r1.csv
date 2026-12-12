@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+d262765b3cbf,2026-12-12-r1,2026-12-12,coffee_shops,coffee_shop,"What is the official website of CHIBI, the coffee shop in Berlin?",website,natural,fresh,berlin
+6dd7c2eadaf2,2026-12-12-r1,2026-12-12,coffee_shops,coffee_shop,Which coffee shop is located at 72 Stresemannstraße in Berlin?,name,natural,fresh,berlin
+19012c13dcbe,2026-12-12-r1,2026-12-12,coffee_shops,coffee_shop,What is the phone number for One Piece Cafe on San Pedro Street in Los Angeles?,phone,natural,stable,los_angeles
+500a442ca099,2026-12-12-r1,2026-12-12,coffee_shops,coffee_shop,What is the street address of the coffee shop Colburn Café in Los Angeles?,address,natural,stable,los_angeles
+f5b8612ba76a,2026-12-12-r1,2026-12-12,coffee_shops,coffee_shop,"What is the official website of Offshoots at the Gardens Cafe, the coffee shop in Denver?",website,natural,stable,denver
+fe6b144a22e9,2026-12-12-r1,2026-12-12,coffee_shops,coffee_shop,What is the phone number for Codos on Invalidenstraße in Berlin?,phone,natural,stable,berlin
+22da36a48e69,2026-12-12-r1,2026-12-12,grocery_produce,grocery_store,What is the phone number for Great Wall Supermarket on West Alameda Avenue in Denver?,phone,natural,fresh,denver
+f0d9d4d31ec9,2026-12-12-r1,2026-12-12,grocery_produce,grocery_store,What is the street address of the grocery store Nam-Hoa Fish Market Inc in Los Angeles?,address,natural,fresh,los_angeles
+01fd75a61f85,2026-12-12-r1,2026-12-12,grocery_produce,grocery_store,Which grocery store is located at 4600 Mueller Boulevard in Austin?,name,natural,stable,austin
+34ef6d731bbf,2026-12-12-r1,2026-12-12,grocery_produce,grocery_store,"What is the official website of Leevers Locavore, the grocery store in Denver?",website,natural,stable,denver
+d5a1ee46133a,2026-12-12-r1,2026-12-12,grocery_produce,produce_market,What is the phone number for Smart Deli on Novalisstraße in Berlin?,phone,natural,stable,berlin
+581f8e797ab2,2026-12-12-r1,2026-12-12,grocery_produce,grocery_store,What is the street address of the grocery store Lazy Acres Market in Los Angeles?,address,natural,stable,los_angeles
+dfad25d22dc3,2026-12-12-r1,2026-12-12,grocery_produce,produce_market,Which produce market is located at 51 Winsstraße in Berlin?,name,natural,stable,berlin
+2bcc70b8a359,2026-12-12-r1,2026-12-12,bike_trails,bike_route,How long is the Denver D1 bike trail near Denver?,length,natural,fresh,denver
+0bb591d22a38,2026-12-12-r1,2026-12-12,bike_trails,bike_route,What is the official website for the Radroute Berlin Leipzig [DE-BE (Berlin)] bike trail near Berlin?,website,natural,fresh,berlin
+0847f5fd5250,2026-12-12-r1,2026-12-12,bike_trails,bike_path,"Is the Arroyo Seco Bike Path bike trail near Los Angeles paved, gravel, or dirt?",surface,natural,stable,los_angeles
+8724f54bc311,2026-12-12-r1,2026-12-12,bike_trails,bike_route,How long is the Southbank to Capital City Trail bike trail near Melbourne?,length,natural,stable,melbourne
+a4dbfde2520c,2026-12-12-r1,2026-12-12,bike_trails,bike_route,How long is the Denver D12 bike trail near Denver?,length,natural,stable,denver
+e8db368b6a76,2026-12-12-r1,2026-12-12,bike_trails,bike_route,How long is the Swanston St: east side bike trail near Melbourne?,length,natural,stable,melbourne
+c623d2eb7828,2026-12-12-r1,2026-12-12,bike_trails,bike_path,"Is the Dry Gulch Trail bike trail near Denver paved, gravel, or dirt?",surface,natural,stable,denver
