@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+586a2c6c353e,2026-12-13-r1,2026-12-13,coffee_shops,coffee_shop,What is the phone number for LeVien Café on Washington Avenue in Philadelphia?,phone,natural,fresh,philadelphia
+8c848d61e8c5,2026-12-13-r1,2026-12-13,coffee_shops,coffee_shop,What is the street address of the coffee shop Crema Coffee and Bakery in Portland?,address,natural,fresh,portland
+5e30e7bbcdc1,2026-12-13-r1,2026-12-13,coffee_shops,coffee_shop,"What is the official website of Old City Coffee, the coffee shop in Philadelphia?",website,natural,stable,philadelphia
+e1fd43cbd696,2026-12-13-r1,2026-12-13,coffee_shops,coffee_shop,Which coffee shop is located at 364 Broadway in Cambridge?,name,natural,stable,boston
+8b0e0e8bd970,2026-12-13-r1,2026-12-13,coffee_shops,coffee_shop,Which coffee shop is located at 7 Station Street in Brookline?,name,natural,stable,boston
+e946a8931154,2026-12-13-r1,2026-12-13,coffee_shops,coffee_shop,What is the phone number for Extracto on Northeast Killingsworth Street in Portland?,phone,natural,stable,portland
+cf7003f44f3f,2026-12-13-r1,2026-12-13,grocery_produce,grocery_store,What is the phone number for Rittenhouse Market on Spruce Street in Philadelphia?,phone,natural,fresh,philadelphia
+bd7dc9809abd,2026-12-13-r1,2026-12-13,grocery_produce,produce_market,What is the street address of the produce market Boston Microgreens in South Boston?,address,natural,fresh,boston
+c2a80eb694c7,2026-12-13-r1,2026-12-13,grocery_produce,produce_market,Which produce market is located at 2340 Northeast Sandy Boulevard in Portland?,name,natural,stable,portland
+ad99ec8b2d9f,2026-12-13-r1,2026-12-13,grocery_produce,grocery_store,"What is the official website of Mariposa Food Co-Op, the grocery store in Philadelphia?",website,natural,stable,philadelphia
+51daec403596,2026-12-13-r1,2026-12-13,grocery_produce,grocery_store,"What is the official website of People's Food Co-op, the grocery store in Portland?",website,natural,stable,portland
+b4bce2eae650,2026-12-13-r1,2026-12-13,grocery_produce,grocery_store,What is the phone number for Broadway Marketplace on Broadway in Boston?,phone,natural,stable,boston
+f622846bfdd6,2026-12-13-r1,2026-12-13,grocery_produce,grocery_store,What is the street address of the grocery store Riverwards Produce - Old City in Philadelphia?,address,natural,stable,philadelphia
+c39db6591609,2026-12-13-r1,2026-12-13,bike_trails,bike_path,How long is the Ceintuurbaan bike trail near Amsterdam?,length,natural,fresh,amsterdam
+a419e1cbbe7a,2026-12-13-r1,2026-12-13,bike_trails,bike_route,How long is the United States Highway 26 (Oregon Bicycle alternative) bike trail near Portland?,length,natural,fresh,portland
+5f8810d81975,2026-12-13-r1,2026-12-13,bike_trails,bike_path,"Is the Piet Heinkade bike trail near Amsterdam paved, gravel, or dirt?",surface,natural,stable,amsterdam
+ea95dac8d722,2026-12-13-r1,2026-12-13,bike_trails,bike_route,How long is the Cycleway 14 bike trail near London?,length,natural,stable,london
+c5ab5212b2c6,2026-12-13-r1,2026-12-13,bike_trails,bike_route,How long is the North 2nd bike trail near Philadelphia?,length,natural,stable,philadelphia
+ce48fae63e4c,2026-12-13-r1,2026-12-13,bike_trails,bike_route,How long is the Cycleway 13 bike trail near London?,length,natural,stable,london
+9fb17280ded7,2026-12-13-r1,2026-12-13,bike_trails,bike_path,"Is the South Carriage Drive bike trail near London paved, gravel, or dirt?",surface,natural,stable,london
