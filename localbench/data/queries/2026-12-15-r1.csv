@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+a6071bef83cf,2026-12-15-r1,2026-12-15,coffee_shops,coffee_shop,"What is the official website of Fix Coffee + Bikes, the coffee shop in Toronto?",website,natural,fresh,toronto
+4e4b8b7ff3bf,2026-12-15-r1,2026-12-15,coffee_shops,coffee_shop,Which coffee shop is located at 53 Roncesvalles Avenue in Toronto?,name,natural,fresh,toronto
+f66fabab6244,2026-12-15-r1,2026-12-15,coffee_shops,coffee_shop,What is the phone number for Tim Hortons on Sherbourne Street in Toronto?,phone,natural,stable,toronto
+3fbc7aeec662,2026-12-15-r1,2026-12-15,coffee_shops,coffee_shop,What is the street address of the coffee shop Broadway's Pastry & Coffee Shop in Boston?,address,natural,stable,boston
+cbecdf10ad44,2026-12-15-r1,2026-12-15,coffee_shops,coffee_shop,What is the street address of the coffee shop Supercoffee in Toronto?,address,natural,stable,toronto
+da9d8fedd991,2026-12-15-r1,2026-12-15,coffee_shops,coffee_shop,"What is the official website of Bevy, the coffee shop in Toronto?",website,natural,stable,toronto
+751cef5701b0,2026-12-15-r1,2026-12-15,coffee_shops,coffee_shop,What is the phone number for Cafe Oro di Napoli on Jarvis Street in Toronto?,phone,natural,stable,toronto
+2b0092fc7bc8,2026-12-15-r1,2026-12-15,grocery_produce,produce_market,What is the phone number for Boston Microgreens on West Broadway in South Boston?,phone,natural,fresh,boston
+4e32c4b7d8f6,2026-12-15-r1,2026-12-15,grocery_produce,grocery_store,What is the street address of the grocery store Thiên Thanh Market in San Jose?,address,natural,fresh,san_jose
+265112146cca,2026-12-15-r1,2026-12-15,grocery_produce,grocery_store,Which grocery store is located at 676 Bloor Street West in Toronto?,name,natural,stable,toronto
+22b104ae9544,2026-12-15-r1,2026-12-15,grocery_produce,grocery_store,"What is the official website of Queen Supermarket Convenience, the grocery store in Toronto?",website,natural,stable,toronto
+b5da0b9efefb,2026-12-15-r1,2026-12-15,grocery_produce,produce_market,"What is the official website of Karma Food Cooperative, the produce market in Toronto?",website,natural,stable,toronto
+3b23b9a59318,2026-12-15-r1,2026-12-15,grocery_produce,grocery_store,What is the street address of the grocery store Maruichi Japanese Food & Deli in Brookline?,address,natural,stable,boston
+08a00ba3f9ac,2026-12-15-r1,2026-12-15,bike_trails,bike_route,How long is the NW 58th St Ballard Greenway bike trail near Seattle?,length,natural,fresh,seattle
+b42b8352144b,2026-12-15-r1,2026-12-15,bike_trails,bike_path,"Is the Summer Street bike trail near Boston paved, gravel, or dirt?",surface,natural,fresh,boston
+378a3bea49ad,2026-12-15-r1,2026-12-15,bike_trails,bike_route,Which organization operates or maintains the M1 Alternative (Paths) bike trail near Sydney?,operator,natural,stable,sydney
+a2cd1dea5d58,2026-12-15-r1,2026-12-15,bike_trails,bike_path,How long is the Westlake Protected Bike Lane bike trail near Seattle?,length,natural,stable,seattle
+1930d8dc11b5,2026-12-15-r1,2026-12-15,bike_trails,bike_route,How long is the North Seattle Greenway bike trail near Seattle?,length,natural,stable,seattle
+6b308c30a0ef,2026-12-15-r1,2026-12-15,bike_trails,bike_path,"Is the Nassaukade bike trail near Amsterdam paved, gravel, or dirt?",surface,natural,stable,amsterdam
+32dc3903f249,2026-12-15-r1,2026-12-15,bike_trails,bike_route,How long is the Whites Creek bike trail near Sydney?,length,natural,stable,sydney
