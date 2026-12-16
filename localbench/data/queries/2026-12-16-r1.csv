@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+f7cb4b365725,2026-12-16-r1,2026-12-16,coffee_shops,coffee_shop,What is the phone number for Dué Market on Esplanade Avenue in New Orleans?,phone,natural,fresh,new_orleans
+8780e4832184,2026-12-16-r1,2026-12-16,coffee_shops,coffee_shop,Which coffee shop is located at 12 kallang avenue in Singapore?,name,natural,fresh,singapore
+306967c0f03b,2026-12-16-r1,2026-12-16,coffee_shops,coffee_shop,What is the street address of the coffee shop Ada Coffee & Bagels in Dublin?,address,natural,stable,dublin
+ce6950c5ace0,2026-12-16-r1,2026-12-16,coffee_shops,coffee_shop,"What is the official website of La Renaissance Pâtisserie and Cafe, the coffee shop in Sydney?",website,natural,stable,sydney
+bceeb29b08cd,2026-12-16-r1,2026-12-16,coffee_shops,coffee_shop,"What is the official website of Hills Cafe & Bakery, the coffee shop in Sydney?",website,natural,stable,sydney
+6f3880e320d5,2026-12-16-r1,2026-12-16,coffee_shops,coffee_shop,What is the street address of the coffee shop Dulcet Bakehouse in Sydney?,address,natural,stable,sydney
+7293cffe3667,2026-12-16-r1,2026-12-16,grocery_produce,grocery_store,"What is the official website of Faubourg Fresh Market, the grocery store in New Orleans?",website,natural,stable,new_orleans
+fb412162d7a4,2026-12-16-r1,2026-12-16,grocery_produce,farm_stand,Which farm stand is located at 519 Hagan Ave in New Orleans?,name,natural,stable,new_orleans
+e770bc8aa395,2026-12-16-r1,2026-12-16,grocery_produce,grocery_store,What is the phone number for New Orleans Food Co-op on Saint Claude Avenue in New Orleans?,phone,natural,stable,new_orleans
+9e879f5bfe58,2026-12-16-r1,2026-12-16,grocery_produce,grocery_store,What is the street address of the grocery store Santo Market in San Jose?,address,natural,stable,san_jose
+c7d4aef40c11,2026-12-16-r1,2026-12-16,grocery_produce,grocery_store,"What is the official website of Supamart, the grocery store in Sydney?",website,natural,stable,sydney
+b4b64bc69d9e,2026-12-16-r1,2026-12-16,grocery_produce,produce_market,Which produce market is located at 34 Wexford Street in Dublin?,name,natural,stable,dublin
+bcf18296c250,2026-12-16-r1,2026-12-16,grocery_produce,grocery_store,What is the street address of the grocery store Thiên Thanh Market in San Jose?,address,natural,stable,san_jose
+40db10960447,2026-12-16-r1,2026-12-16,bike_trails,bike_route,How long is the I-880 Corridor bike trail near San Jose?,length,natural,fresh,san_jose
+2ffb76b8d6e6,2026-12-16-r1,2026-12-16,bike_trails,bike_path,"Is the John Finley Walk bike trail near New York paved, gravel, or dirt?",surface,natural,fresh,new_york
+411cdcf9e58e,2026-12-16-r1,2026-12-16,bike_trails,bike_route,How long is the Macombs Road bike trail near New York?,length,natural,stable,new_york
+e6c5809c8b60,2026-12-16-r1,2026-12-16,bike_trails,bike_route,How long is the 23rd Street bike trail near New York?,length,natural,stable,new_york
+a431f68d7ee4,2026-12-16-r1,2026-12-16,bike_trails,bike_route,How long is the Balmain Road bike trail near Sydney?,length,natural,stable,sydney
+8a42d8c5d4db,2026-12-16-r1,2026-12-16,bike_trails,bike_route,How long is the Marina Promenade bike trail near Singapore?,length,natural,stable,singapore
+efad6c649792,2026-12-16-r1,2026-12-16,bike_trails,bike_path,"Is the Moore Park Road and Fitzroy Street Pop-Up Cycleway bike trail near Sydney paved, gravel, or dirt?",surface,natural,stable,sydney
