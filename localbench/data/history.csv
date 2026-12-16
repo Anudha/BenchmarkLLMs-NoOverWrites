@@ -214,3 +214,8 @@ run_id,date,evaluated_at,engine,vertical,n,errors,recall_at_k,mrr_at_k,answer_ac
 2026-12-16-r1,2026-12-16,2026-12-16T03:25:20Z,nominatim,bike_trails,7,,0.2857,0.2143,
 2026-12-16-r1,2026-12-16,2026-12-16T03:25:20Z,nominatim,coffee_shops,6,,0.0,0.0,
 2026-12-16-r1,2026-12-16,2026-12-16T03:25:20Z,nominatim,grocery_produce,7,,0.0,0.0,
+2026-12-16-r2,2026-12-16,2026-12-16T18:30:25Z,ddgs,all,0,20,,,
+2026-12-16-r2,2026-12-16,2026-12-16T18:31:07Z,nominatim,all,20,0,0.15,0.125,
+2026-12-16-r2,2026-12-16,2026-12-16T18:31:07Z,nominatim,bike_trails,7,,0.4286,0.3571,
+2026-12-16-r2,2026-12-16,2026-12-16T18:31:07Z,nominatim,coffee_shops,7,,0.0,0.0,
+2026-12-16-r2,2026-12-16,2026-12-16T18:31:07Z,nominatim,grocery_produce,6,,0.0,0.0,

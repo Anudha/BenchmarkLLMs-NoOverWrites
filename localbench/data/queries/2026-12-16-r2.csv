@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+56c64993a33b,2026-12-16-r2,2026-12-16,coffee_shops,coffee_shop,What is the street address of the coffee shop Sunrise Deli in San Francisco?,address,natural,fresh,san_francisco
+de9ec00bd3e5,2026-12-16-r2,2026-12-16,coffee_shops,coffee_shop,Which coffee shop is located at 1799 McAllister Street in San Francisco?,name,natural,fresh,san_francisco
+45e0e6032f28,2026-12-16-r2,2026-12-16,coffee_shops,coffee_shop,What is the phone number for Wooly Pig on 3rd Street in San Francisco?,phone,natural,stable,san_francisco
+72806391ef8a,2026-12-16-r2,2026-12-16,coffee_shops,coffee_shop,"What is the official website of Sette Cafe, the coffee shop in Sydney?",website,natural,stable,sydney
+713de9c7caca,2026-12-16-r2,2026-12-16,coffee_shops,coffee_shop,Which coffee shop is located at 3338 24th Street in San Francisco?,name,natural,stable,san_francisco
+ed560791b8d1,2026-12-16-r2,2026-12-16,coffee_shops,coffee_shop,What is the street address of the coffee shop Shift Eatery in Sydney?,address,natural,stable,sydney
+9bf191fc931b,2026-12-16-r2,2026-12-16,coffee_shops,coffee_shop,"What is the official website of Donut Papi, the coffee shop in Sydney?",website,natural,stable,sydney
+f92df76654e9,2026-12-16-r2,2026-12-16,grocery_produce,grocery_store,"What is the official website of Green Earth, the grocery store in San Francisco?",website,natural,fresh,san_francisco
+2c81402f824c,2026-12-16-r2,2026-12-16,grocery_produce,grocery_store,Which grocery store is located at 203 Folsom Street in San Francisco?,name,natural,stable,san_francisco
+aa09839c7960,2026-12-16-r2,2026-12-16,grocery_produce,grocery_store,What is the street address of the grocery store Other Avenues Grocery Co-op in San Francisco?,address,natural,stable,san_francisco
+f9089041b37d,2026-12-16-r2,2026-12-16,grocery_produce,grocery_store,What is the phone number for Bloor Meat & Grocery on Bloor Street West in Toronto?,phone,natural,stable,toronto
+f8dab30ee995,2026-12-16-r2,2026-12-16,grocery_produce,grocery_store,Which grocery store is located at 506 Queen Street West in Toronto?,name,natural,stable,toronto
+a29f1ef806ee,2026-12-16-r2,2026-12-16,grocery_produce,grocery_store,"What is the official website of QE Foodstore Waterloo, the grocery store in Sydney?",website,natural,stable,sydney
+2761837b1604,2026-12-16-r2,2026-12-16,bike_trails,bike_path,"Is the Castlereagh Street Cycleway bike trail near Sydney paved, gravel, or dirt?",surface,natural,fresh,sydney
+c01e7987f9c6,2026-12-16-r2,2026-12-16,bike_trails,bike_route,How long is the Bloor bike trail near Toronto?,length,natural,fresh,toronto
+f632524769b2,2026-12-16-r2,2026-12-16,bike_trails,bike_path,"Is the Schöneberger Schleife bike trail near Berlin paved, gravel, or dirt?",surface,natural,stable,berlin
+9b0ef8a4bd53,2026-12-16-r2,2026-12-16,bike_trails,bike_route,Which organization operates or maintains the Epsom bike trail near Sydney?,operator,natural,stable,sydney
+7e47f0007a1b,2026-12-16-r2,2026-12-16,bike_trails,bike_route,How long is the Collins - Styles - Leichhardt - Marion bike trail near Sydney?,length,natural,stable,sydney
+f04a5731e4f3,2026-12-16-r2,2026-12-16,bike_trails,bike_route,Which organization operates or maintains the Barcom Boundary Lawson bike trail near Sydney?,operator,natural,stable,sydney
+f0f1d665c262,2026-12-16-r2,2026-12-16,bike_trails,bike_path,"Is the South 10th Street bike trail near San Jose paved, gravel, or dirt?",surface,natural,stable,san_jose
