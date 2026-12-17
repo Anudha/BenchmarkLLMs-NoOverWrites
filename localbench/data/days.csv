@@ -122,3 +122,6 @@ run_id,date,vertical,n_queries,n_fresh,pool_stable,pool_fresh,fields,cities
 2026-12-16-r2,2026-12-16,coffee_shops,7,2,540,16,address:2;name:2;phone:1;website:2,san_francisco;singapore;toronto;sydney;berlin;san_jose
 2026-12-16-r2,2026-12-16,grocery_produce,6,1,97,1,address:1;name:2;phone:1;website:2,san_francisco;singapore;toronto;sydney;berlin;san_jose
 2026-12-16-r2,2026-12-16,bike_trails,7,2,117,43,length:2;operator:2;surface:3,san_francisco;singapore;toronto;sydney;berlin;san_jose
+2026-12-17-r1,2026-12-17,coffee_shops,6,2,835,57,address:2;name:1;phone:1;website:2,boston;seattle;singapore;vancouver;los_angeles;berlin
+2026-12-17-r1,2026-12-17,grocery_produce,7,2,79,4,address:1;name:2;phone:2;website:2,boston;seattle;singapore;vancouver;los_angeles;berlin
+2026-12-17-r1,2026-12-17,bike_trails,7,2,125,41,length:4;surface:3,boston;seattle;singapore;vancouver;los_angeles;berlin

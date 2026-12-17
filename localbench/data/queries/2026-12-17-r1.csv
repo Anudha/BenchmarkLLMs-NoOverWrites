@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+c136202a9fa4,2026-12-17-r1,2026-12-17,coffee_shops,coffee_shop,What is the phone number for Bang Bang Cafe on Western Avenue in Seattle?,phone,natural,fresh,seattle
+bc9932de5f05,2026-12-17-r1,2026-12-17,coffee_shops,coffee_shop,Which coffee shop is located at 1316 East Pike Street in Seattle?,name,natural,fresh,seattle
+e58f15249ee0,2026-12-17-r1,2026-12-17,coffee_shops,coffee_shop,What is the street address of the coffee shop The Buzz Cafe in Seattle?,address,natural,stable,seattle
+44fbd3f39e10,2026-12-17-r1,2026-12-17,coffee_shops,coffee_shop,"What is the official website of Café Dorle, the coffee shop in Berlin?",website,natural,stable,berlin
+90b2a62e64eb,2026-12-17-r1,2026-12-17,coffee_shops,coffee_shop,"What is the official website of Bru Coffeebar, the coffee shop in Los Angeles?",website,natural,stable,los_angeles
+9f40b2a98442,2026-12-17-r1,2026-12-17,coffee_shops,coffee_shop,What is the street address of the coffee shop Hood Famous Cafe and Bar in Seattle?,address,natural,stable,seattle
+f13b65f6eba4,2026-12-17-r1,2026-12-17,grocery_produce,grocery_store,Which grocery store is located at 2221 3rd Avenue in Seattle?,name,natural,fresh,seattle
+ff522228c1cc,2026-12-17-r1,2026-12-17,grocery_produce,grocery_store,What is the phone number for Vegan Supply on East Pender Street in Vancouver?,phone,natural,fresh,vancouver
+4c6efaaee083,2026-12-17-r1,2026-12-17,grocery_produce,grocery_store,"What is the official website of Hannam Chain Supermarket, the grocery store in Los Angeles?",website,natural,stable,los_angeles
+c2c55f66c792,2026-12-17-r1,2026-12-17,grocery_produce,grocery_store,What is the street address of the grocery store Mayuri International Foods in Seattle?,address,natural,stable,seattle
+6db1499c9f0e,2026-12-17-r1,2026-12-17,grocery_produce,produce_market,"What is the official website of Cookbook, the produce market in Los Angeles?",website,natural,stable,los_angeles
+73e236f030e9,2026-12-17-r1,2026-12-17,grocery_produce,produce_market,Which produce market is located at 51 Winsstraße in Berlin?,name,natural,stable,berlin
+68184d3ed558,2026-12-17-r1,2026-12-17,grocery_produce,grocery_store,What is the phone number for Big Saver Foods on N Broadway in Los Angeles?,phone,natural,stable,los_angeles
+cf79ffeaa9dd,2026-12-17-r1,2026-12-17,bike_trails,bike_path,"Is the Massachusetts Avenue bike trail near Boston paved, gravel, or dirt?",surface,natural,fresh,boston
+7e03bc2c4ebb,2026-12-17-r1,2026-12-17,bike_trails,bike_route,How long is the RR10 - Eichwalde-Route bike trail near Berlin?,length,natural,fresh,berlin
+a42110d41d9b,2026-12-17-r1,2026-12-17,bike_trails,bike_path,"Is the I 90 Trail bike trail near Seattle paved, gravel, or dirt?",surface,natural,stable,seattle
+b4c8f2554964,2026-12-17-r1,2026-12-17,bike_trails,bike_route,How long is the Central Ridge Greenway bike trail near Seattle?,length,natural,stable,seattle
+9324e8511e0a,2026-12-17-r1,2026-12-17,bike_trails,bike_route,How long is the Marginal Way Cycle Route bike trail near Seattle?,length,natural,stable,seattle
+26c398480444,2026-12-17-r1,2026-12-17,bike_trails,bike_route,How long is the Wallingford Greenway bike trail near Seattle?,length,natural,stable,seattle
+3ba7811c5e7c,2026-12-17-r1,2026-12-17,bike_trails,bike_path,"Is the Central Valley Greenway bike trail near Vancouver paved, gravel, or dirt?",surface,natural,stable,vancouver
