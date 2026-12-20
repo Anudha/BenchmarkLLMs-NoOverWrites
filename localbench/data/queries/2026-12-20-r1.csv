@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+7d8806df1b30,2026-12-20-r1,2026-12-20,coffee_shops,coffee_shop,What is the street address of the coffee shop Louis in Amsterdam?,address,natural,fresh,amsterdam
+d411d8efd794,2026-12-20-r1,2026-12-20,coffee_shops,coffee_shop,Which coffee shop is located at 3 Haarlemmerplein in Amsterdam?,name,natural,fresh,amsterdam
+d0e5d96ab5d9,2026-12-20-r1,2026-12-20,coffee_shops,coffee_shop,What is the phone number for De Blaffende Vis on Westerstraat in Amsterdam?,phone,natural,stable,amsterdam
+c2f0cc55cc44,2026-12-20-r1,2026-12-20,coffee_shops,coffee_shop,"What is the official website of Noshington, the coffee shop in Dublin?",website,natural,stable,dublin
+9c3bf71718e5,2026-12-20-r1,2026-12-20,coffee_shops,coffee_shop,Which coffee shop is located at 100 Market Street in Philadelphia?,name,natural,stable,philadelphia
+5bc0a02b7c98,2026-12-20-r1,2026-12-20,coffee_shops,coffee_shop,What is the street address of the coffee shop Latei in Amsterdam?,address,natural,stable,amsterdam
+79662b074793,2026-12-20-r1,2026-12-20,coffee_shops,coffee_shop,"What is the official website of Out West Philly, the coffee shop in Philadelphia?",website,natural,stable,philadelphia
+cb8d772a63fe,2026-12-20-r1,2026-12-20,grocery_produce,grocery_store,What is the phone number for Sterk on De Clercqstraat in Amsterdam?,phone,natural,fresh,amsterdam
+ec2d0568cd81,2026-12-20-r1,2026-12-20,grocery_produce,grocery_store,"What is the official website of Rittenhouse Market, the grocery store in Philadelphia?",website,natural,fresh,philadelphia
+2d7e85f27dca,2026-12-20-r1,2026-12-20,grocery_produce,grocery_store,What is the street address of the grocery store Stadsmarkt De Pijp in Amsterdam?,address,natural,stable,amsterdam
+ebde24a7983c,2026-12-20-r1,2026-12-20,grocery_produce,produce_market,Which produce market is located at 1730 Chestnut Street in Philadelphia?,name,natural,stable,philadelphia
+59b58105e07c,2026-12-20-r1,2026-12-20,grocery_produce,grocery_store,"What is the official website of Makkah Market, the grocery store in Philadelphia?",website,natural,stable,philadelphia
+78b180b75356,2026-12-20-r1,2026-12-20,grocery_produce,grocery_store,What is the street address of the grocery store C&C Asian Market in Amsterdam?,address,natural,stable,amsterdam
+dc943990900f,2026-12-20-r1,2026-12-20,bike_trails,bike_route,How long is the Schuylkill River Trail bike trail near Philadelphia?,length,natural,fresh,philadelphia
+66b9aeda7be9,2026-12-20-r1,2026-12-20,bike_trails,bike_path,"Is the Grays Ferry Crescent bike trail near Philadelphia paved, gravel, or dirt?",surface,natural,fresh,philadelphia
+30a37900ae32,2026-12-20-r1,2026-12-20,bike_trails,bike_route,How long is the Tanjong Rhu Park Connector bike trail near Singapore?,length,natural,stable,singapore
+4bfa5bfe9a23,2026-12-20-r1,2026-12-20,bike_trails,bike_route,How long is the East Coast Park bike trail near Singapore?,length,natural,stable,singapore
+8f862b760c6c,2026-12-20-r1,2026-12-20,bike_trails,bike_route,How long is the Walnut St bike trail near Philadelphia?,length,natural,stable,philadelphia
+ee05842969d3,2026-12-20-r1,2026-12-20,bike_trails,bike_route,How long is the Cherry Creek Trail bike trail near Denver?,length,natural,stable,denver
+4fdf61beb449,2026-12-20-r1,2026-12-20,bike_trails,bike_path,"Is the 18th Street bike trail near Denver paved, gravel, or dirt?",surface,natural,stable,denver
