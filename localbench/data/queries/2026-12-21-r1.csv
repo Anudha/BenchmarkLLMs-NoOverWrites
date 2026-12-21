@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+cde71fccf07a,2026-12-21-r1,2026-12-21,coffee_shops,coffee_shop,What is the street address of the coffee shop Persimmon Coffee in Philadelphia?,address,natural,fresh,philadelphia
+43d4a013ea49,2026-12-21-r1,2026-12-21,coffee_shops,coffee_shop,Which coffee shop is located at 600 Washington Avenue in Philadelphia?,name,natural,fresh,philadelphia
+83a236ccd77b,2026-12-21-r1,2026-12-21,coffee_shops,coffee_shop,"What is the official website of Loretta's, the coffee shop in Philadelphia?",website,natural,stable,philadelphia
+203e960ddb58,2026-12-21-r1,2026-12-21,coffee_shops,coffee_shop,What is the phone number for Madis Coffee Roasters on Lancaster Avenue in Philadelphia?,phone,natural,stable,philadelphia
+042113670da4,2026-12-21-r1,2026-12-21,coffee_shops,coffee_shop,Which coffee shop is located at 1172 South 9th Street in Philadelphia?,name,natural,stable,philadelphia
+cd8df22f0324,2026-12-21-r1,2026-12-21,coffee_shops,coffee_shop,What is the street address of the coffee shop Grindcore House in Philadelphia?,address,natural,stable,philadelphia
+c308d2e1c6b8,2026-12-21-r1,2026-12-21,coffee_shops,coffee_shop,What is the phone number for Korio on Tan Quee Lan Street in Singapore?,phone,natural,stable,singapore
+cf22724ee8b8,2026-12-21-r1,2026-12-21,grocery_produce,grocery_store,Which grocery store is located at 1733 Spruce Street in Philadelphia?,name,natural,fresh,philadelphia
+71539e947ec2,2026-12-21-r1,2026-12-21,grocery_produce,grocery_store,What is the phone number for Mariposa Food Co-Op on Baltimore Avenue in Philadelphia?,phone,natural,stable,philadelphia
+d932fed89a5d,2026-12-21-r1,2026-12-21,grocery_produce,grocery_store,"What is the official website of 3J's Food Market, the grocery store in Philadelphia?",website,natural,stable,philadelphia
+a8af5eb557af,2026-12-21-r1,2026-12-21,grocery_produce,grocery_store,What is the street address of the grocery store Supremo Foodmarket in Philadelphia?,address,natural,stable,philadelphia
+f8868b9fe38f,2026-12-21-r1,2026-12-21,grocery_produce,farm_stand,"What is the official website of Rittenhouse Farmers Market, the farm stand in Philadelphia?",website,natural,stable,philadelphia
+3c40e4069e0c,2026-12-21-r1,2026-12-21,grocery_produce,grocery_store,Which grocery store is located at #B1-25 Chinatown Point in Singapore?,name,natural,stable,singapore
+0275458118bd,2026-12-21-r1,2026-12-21,bike_trails,bike_route,Which bike trail runs from Central Park South to 34th Street near New York?,name,natural,fresh,new_york
+496d42a1218f,2026-12-21-r1,2026-12-21,bike_trails,bike_route,How long is the Central Park West bike trail near New York?,length,natural,fresh,new_york
+cca450747e43,2026-12-21-r1,2026-12-21,bike_trails,bike_path,"Is the Regent's Canal towpath bike trail near London paved, gravel, or dirt?",surface,natural,stable,london
+395fe09357b3,2026-12-21-r1,2026-12-21,bike_trails,bike_route,How long is the 28th Street bike trail near New York?,length,natural,stable,new_york
+3e0b4bcd267f,2026-12-21-r1,2026-12-21,bike_trails,bike_route,How long is the Onderdonk Avenue bike trail near New York?,length,natural,stable,new_york
+c87f27a79e51,2026-12-21-r1,2026-12-21,bike_trails,bike_route,Which bike trail runs from 133rd Street to Lincoln Avenue near New York?,name,natural,stable,new_york
+145c11cf0925,2026-12-21-r1,2026-12-21,bike_trails,bike_route,Which bike trail runs from Morgan Avenue to Kent Avenue near New York?,name,natural,stable,new_york
