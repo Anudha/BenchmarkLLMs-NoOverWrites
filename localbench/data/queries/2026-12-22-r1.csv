@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+20d95c370f15,2026-12-22-r1,2026-12-22,coffee_shops,coffee_shop,"What is the official website of Brother Baba Budan, the coffee shop in Melbourne?",website,natural,fresh,melbourne
+8c579379249a,2026-12-22-r1,2026-12-22,coffee_shops,coffee_shop,Which coffee shop is located at 318 East 5th Street in Austin?,name,natural,fresh,austin
+ef4cad049ffe,2026-12-22-r1,2026-12-22,coffee_shops,coffee_shop,What is the phone number for Jo's Coffee Red River on East 41st Street in Austin?,phone,natural,stable,austin
+ea3bd7ce0ea3,2026-12-22-r1,2026-12-22,coffee_shops,coffee_shop,What is the street address of the coffee shop The Meteor Cafe in Austin?,address,natural,stable,austin
+fc03cd3ccc26,2026-12-22-r1,2026-12-22,coffee_shops,coffee_shop,Which coffee shop is located at 1203 East 11th Street in Austin?,name,natural,stable,austin
+df9969574d64,2026-12-22-r1,2026-12-22,coffee_shops,coffee_shop,"What is the official website of St Peter's Place Coffee Caravan, the coffee shop in Melbourne?",website,natural,stable,melbourne
+62b388c6a50b,2026-12-22-r1,2026-12-22,coffee_shops,coffee_shop,What is the phone number for Cafe Ecco on Nicholson Street in Melbourne?,phone,natural,stable,melbourne
+32c08c57230b,2026-12-22-r1,2026-12-22,grocery_produce,grocery_store,Which grocery store is located at 277 Smith Street in Melbourne?,name,natural,stable,melbourne
+a9528cb19601,2026-12-22-r1,2026-12-22,grocery_produce,grocery_store,"What is the phone number for Texas Law Guns, Injury & Accident Lawyers on South Interstate 35 in Austin?",phone,natural,stable,austin
+b022241df0c6,2026-12-22-r1,2026-12-22,grocery_produce,farm_stand,"What is the official website of Boggy Creek Farm, the farm stand in Austin?",website,natural,stable,austin
+b10d50546ceb,2026-12-22-r1,2026-12-22,grocery_produce,grocery_store,What is the street address of the grocery store Dia's Market in Austin?,address,natural,stable,austin
+56dd5a4987c1,2026-12-22-r1,2026-12-22,grocery_produce,grocery_store,Which grocery store is located at 1148 Airport Boulevard Austin in TX 78702?,name,natural,stable,austin
+3c8230b93022,2026-12-22-r1,2026-12-22,grocery_produce,grocery_store,What is the street address of the grocery store Casa Iberica in Melbourne?,address,natural,stable,melbourne
+2fe606852b19,2026-12-22-r1,2026-12-22,bike_trails,bike_route,What is the official website for the Central Urban Loop bike trail near Singapore?,website,natural,fresh,singapore
+84c8e1a08f48,2026-12-22-r1,2026-12-22,bike_trails,bike_route,How long is the Alexandra Park Connector bike trail near Singapore?,length,natural,fresh,singapore
+6f997dff1cdf,2026-12-22-r1,2026-12-22,bike_trails,bike_route,How long is the Norman C. Francis Trail bike trail near New Orleans?,length,natural,stable,new_orleans
+20806011e957,2026-12-22-r1,2026-12-22,bike_trails,bike_route,How long is the Kallang Riverside Park bike trail near Singapore?,length,natural,stable,singapore
+f1fbc4ba64d6,2026-12-22-r1,2026-12-22,bike_trails,bike_path,"Is the Big Lake Path bike trail near New Orleans paved, gravel, or dirt?",surface,natural,stable,new_orleans
+6f4dff758870,2026-12-22-r1,2026-12-22,bike_trails,bike_path,"Is the Barton Creek Greenbelt bike trail near Austin paved, gravel, or dirt?",surface,natural,stable,austin
+2bce00f4497c,2026-12-22-r1,2026-12-22,bike_trails,bike_route,How long is the Johnson Creek Trail bike trail near Austin?,length,natural,stable,austin
