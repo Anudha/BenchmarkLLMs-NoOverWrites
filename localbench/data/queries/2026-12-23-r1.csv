@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+540405065bf8,2026-12-23-r1,2026-12-23,coffee_shops,coffee_shop,Which coffee shop is located at 318 East 5th Street in Austin?,name,natural,fresh,austin
+f8b1161320eb,2026-12-23-r1,2026-12-23,coffee_shops,coffee_shop,What is the street address of the coffee shop Brasserie Bâton in Amsterdam?,address,natural,fresh,amsterdam
+8de8322a3247,2026-12-23-r1,2026-12-23,coffee_shops,coffee_shop,What is the phone number for Cherrywood Coffee House on E 38th 1/2 St. in Austin?,phone,natural,stable,austin
+cebc376df76a,2026-12-23-r1,2026-12-23,coffee_shops,coffee_shop,"What is the official website of Immersion, the coffee shop in Paris?",website,natural,stable,paris
+91dceb765ff6,2026-12-23-r1,2026-12-23,coffee_shops,coffee_shop,What is the street address of the coffee shop Purr-Fecto Cat Lounge in Austin?,address,natural,stable,austin
+5eb4bbc66786,2026-12-23-r1,2026-12-23,coffee_shops,coffee_shop,"What is the official website of T'Cup, the coffee shop in Paris?",website,natural,stable,paris
+7f3cb5724dda,2026-12-23-r1,2026-12-23,grocery_produce,grocery_store,What is the street address of the grocery store Greens Supermarket in Sydney?,address,natural,fresh,sydney
+d53bc64098ea,2026-12-23-r1,2026-12-23,grocery_produce,grocery_store,"What is the official website of Sterk, the grocery store in Amsterdam?",website,natural,fresh,amsterdam
+a071d074ced7,2026-12-23-r1,2026-12-23,grocery_produce,grocery_store,Which grocery store is located at 65 Schönhauser Allee in Berlin?,name,natural,stable,berlin
+5089356bbc1c,2026-12-23-r1,2026-12-23,grocery_produce,produce_market,What is the phone number for Le Zingam on Rue du Chemin Vert in Paris 11eme Arrondissement?,phone,natural,stable,paris
+02749c45c1fa,2026-12-23-r1,2026-12-23,grocery_produce,grocery_store,"What is the official website of Le Retour à la Terre Rive Gauche, the grocery store in Paris?",website,natural,stable,paris
+884b3217b577,2026-12-23-r1,2026-12-23,grocery_produce,grocery_store,What is the street address of the grocery store Ekodis in Amsterdam?,address,natural,stable,amsterdam
+5a251319c31a,2026-12-23-r1,2026-12-23,grocery_produce,grocery_store,Which grocery store is located at 80c Greifswalder Straße in Berlin?,name,natural,stable,berlin
+880d970dbccc,2026-12-23-r1,2026-12-23,bike_trails,bike_route,Which bike trail runs from Kent St City to North Sydney near Sydney?,name,natural,fresh,sydney
+f0b5318f0e53,2026-12-23-r1,2026-12-23,bike_trails,bike_route,How long is the VIF V6 Cergy-Pontoise - Tournan-en-Brie bike trail near Paris?,length,natural,fresh,paris
+3ceb012dfa1b,2026-12-23-r1,2026-12-23,bike_trails,bike_route,How long is the Kensington local routes bike trail near Sydney?,length,natural,stable,sydney
+d22496c470ef,2026-12-23-r1,2026-12-23,bike_trails,bike_route,How long is the RR7 - Hohenschönhausen-Route bike trail near Berlin?,length,natural,stable,berlin
+ad20591c1058,2026-12-23-r1,2026-12-23,bike_trails,bike_path,How long is the Westbank Expressway Trail bike trail near New Orleans?,length,natural,stable,new_orleans
+477454466fe9,2026-12-23-r1,2026-12-23,bike_trails,bike_path,"Is the Moore Park Road and Fitzroy Street Pop-Up Cycleway bike trail near Sydney paved, gravel, or dirt?",surface,natural,stable,sydney
+84a3c807bc27,2026-12-23-r1,2026-12-23,bike_trails,bike_path,"Is the Wibautstraat bike trail near Amsterdam paved, gravel, or dirt?",surface,natural,stable,amsterdam
