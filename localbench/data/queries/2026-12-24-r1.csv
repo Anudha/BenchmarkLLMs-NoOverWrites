@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+8bea19cb32c7,2026-12-24-r1,2026-12-24,coffee_shops,coffee_shop,"What is the official website of Coffeshop Reefer, the coffee shop in Amsterdam?",website,natural,fresh,amsterdam
+50d41c238b11,2026-12-24-r1,2026-12-24,coffee_shops,coffee_shop,What is the street address of the coffee shop Five Ways Coffee in Amsterdam?,address,natural,fresh,amsterdam
+cb1686eedfee,2026-12-24-r1,2026-12-24,coffee_shops,coffee_shop,Which coffee shop is located at 86 Whitechapel High Street in London?,name,natural,stable,london
+6028c87e17e9,2026-12-24-r1,2026-12-24,coffee_shops,coffee_shop,What is the phone number for Cherry On on Pembridge Road in London?,phone,natural,stable,london
+8c7e42e5b816,2026-12-24-r1,2026-12-24,coffee_shops,coffee_shop,"What is the official website of Steam Espresso Bar, the coffee shop in Denver?",website,natural,stable,denver
+122f26982b0c,2026-12-24-r1,2026-12-24,coffee_shops,coffee_shop,What is the phone number for Ariomi The Space - Cafe on May Lane in Sydney?,phone,natural,stable,sydney
+283666e2008f,2026-12-24-r1,2026-12-24,coffee_shops,coffee_shop,What is the street address of the coffee shop Collective in London?,address,natural,stable,london
+2fc86fe6d864,2026-12-24-r1,2026-12-24,grocery_produce,grocery_store,Which grocery store is located at 52-56 Kingsland Road in London?,name,natural,fresh,london
+fdc89ce1411b,2026-12-24-r1,2026-12-24,grocery_produce,grocery_store,"What is the official website of Sterk, the grocery store in Amsterdam?",website,natural,fresh,amsterdam
+35465942ea1e,2026-12-24-r1,2026-12-24,grocery_produce,produce_market,What is the phone number for Sara Foods on Hereford Road in London?,phone,natural,stable,london
+970a7b92c85e,2026-12-24-r1,2026-12-24,grocery_produce,grocery_store,What is the street address of the grocery store C&C Asian Market in Amsterdam?,address,natural,stable,amsterdam
+a5aaac90c1f3,2026-12-24-r1,2026-12-24,grocery_produce,grocery_store,"What is the official website of Pacific Mercantile Company, the grocery store in Denver?",website,natural,stable,denver
+eb14cbbf68a9,2026-12-24-r1,2026-12-24,grocery_produce,grocery_store,What is the phone number for Honest to Goodness on McEvoy Street in Sydney?,phone,natural,stable,sydney
+356502008c21,2026-12-24-r1,2026-12-24,bike_trails,bike_path,How long is the Arapahoe Street bike trail near Denver?,length,natural,fresh,denver
+77378b3c8b8c,2026-12-24-r1,2026-12-24,bike_trails,bike_route,How long is the City to Gladesville bike trail near Sydney?,length,natural,fresh,sydney
+32512369b29d,2026-12-24-r1,2026-12-24,bike_trails,bike_path,"Is the MoPac Bridge / Loop 360 bike trail near Austin paved, gravel, or dirt?",surface,natural,stable,austin
+80be5e29c7e5,2026-12-24-r1,2026-12-24,bike_trails,bike_route,How long is the MCG & surrounds bike trail near Melbourne?,length,natural,stable,melbourne
+2f09d861b9f1,2026-12-24-r1,2026-12-24,bike_trails,bike_route,How long is the St Kilda Road bike trail near Melbourne?,length,natural,stable,melbourne
+18ac79552597,2026-12-24-r1,2026-12-24,bike_trails,bike_route,How long is the Kensington local routes bike trail near Sydney?,length,natural,stable,sydney
+21381fc1d936,2026-12-24-r1,2026-12-24,bike_trails,bike_path,"Is the Nassaukade bike trail near Amsterdam paved, gravel, or dirt?",surface,natural,stable,amsterdam
