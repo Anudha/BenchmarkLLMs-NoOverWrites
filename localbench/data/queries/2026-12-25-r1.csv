@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+099cba112701,2026-12-25-r1,2026-12-25,coffee_shops,coffee_shop,Which coffee shop is located at 2A Plantage Middenlaan in Amsterdam?,name,natural,fresh,amsterdam
+1867905f8078,2026-12-25-r1,2026-12-25,coffee_shops,coffee_shop,What is the street address of the coffee shop Aiyaohno Matcha and Fruit Parlour in Vancouver?,address,natural,fresh,vancouver
+bf235e7267ef,2026-12-25-r1,2026-12-25,coffee_shops,coffee_shop,What is the phone number for Kaffeemitte on Weinmeisterstraße in Berlin?,phone,natural,stable,berlin
+2799ca1b055e,2026-12-25-r1,2026-12-25,coffee_shops,coffee_shop,"What is the official website of Café Albrecht, the coffee shop in Berlin?",website,natural,stable,berlin
+c07aa038afdd,2026-12-25-r1,2026-12-25,coffee_shops,coffee_shop,What is the phone number for Van Leeuwen on Keizersgracht in Amsterdam?,phone,natural,stable,amsterdam
+d7dbc5ad3c9a,2026-12-25-r1,2026-12-25,coffee_shops,coffee_shop,"What is the official website of 19grams, the coffee shop in Berlin?",website,natural,stable,berlin
+60733840d902,2026-12-25-r1,2026-12-25,coffee_shops,coffee_shop,Which coffee shop is located at 268 Van Hallstraat in Amsterdam?,name,natural,stable,amsterdam
+e92e63bc0992,2026-12-25-r1,2026-12-25,grocery_produce,grocery_store,What is the phone number for Sterk on De Clercqstraat in Amsterdam?,phone,natural,fresh,amsterdam
+40b43f8341a5,2026-12-25-r1,2026-12-25,grocery_produce,grocery_store,What is the street address of the grocery store Vegan Supply in Vancouver?,address,natural,fresh,vancouver
+8043c63501aa,2026-12-25-r1,2026-12-25,grocery_produce,grocery_store,"What is the official website of Little Tokyo Market Place, the grocery store in Los Angeles?",website,natural,stable,los_angeles
+95ab9d54103e,2026-12-25-r1,2026-12-25,grocery_produce,produce_market,Which produce market is located at 3526 West Slauson Avenue in Los Angeles?,name,natural,stable,los_angeles
+265966ca9bec,2026-12-25-r1,2026-12-25,grocery_produce,grocery_store,"What is the official website of Stadsmarkt De Pijp, the grocery store in Amsterdam?",website,natural,stable,amsterdam
+e6997d108fc5,2026-12-25-r1,2026-12-25,grocery_produce,produce_market,Which produce market is located at 51 Winsstraße in Berlin?,name,natural,stable,berlin
+8301b473af63,2026-12-25-r1,2026-12-25,grocery_produce,grocery_store,What is the phone number for Koshco Superstore on West Pico Boulevard in Los Angeles?,phone,natural,stable,los_angeles
+ffc6bcf11333,2026-12-25-r1,2026-12-25,bike_trails,bike_path,How long is the Pacific Street bike trail near Vancouver?,length,natural,fresh,vancouver
+f5d5f842cf12,2026-12-25-r1,2026-12-25,bike_trails,bike_route,Which organization operates or maintains the Berliner Mauerweg bike trail near Berlin?,operator,natural,fresh,berlin
+b1bf039d4601,2026-12-25-r1,2026-12-25,bike_trails,bike_route,How long is the Marina Promenade bike trail near Singapore?,length,natural,stable,singapore
+d040e932865a,2026-12-25-r1,2026-12-25,bike_trails,bike_route,How long is the Homer Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
+e6e3fc351f13,2026-12-25-r1,2026-12-25,bike_trails,bike_route,How long is the Ontario Greenway bike trail near Vancouver?,length,natural,stable,vancouver
+7ee7c4f49d99,2026-12-25-r1,2026-12-25,bike_trails,bike_route,How long is the Burrard Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
