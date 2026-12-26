@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+089a6868dc9a,2026-12-26-r1,2026-12-26,coffee_shops,coffee_shop,Which coffee shop is located at 1164 Robson Street in Vancouver?,name,natural,fresh,vancouver
+1de3e05f9ef9,2026-12-26-r1,2026-12-26,coffee_shops,coffee_shop,"What is the official website of Level Coworking, the coffee shop in Paris?",website,natural,fresh,paris
+745b992f43d1,2026-12-26-r1,2026-12-26,coffee_shops,coffee_shop,What is the street address of the coffee shop 3J's Cafe in Philadelphia?,address,natural,stable,philadelphia
+0925b68e879e,2026-12-26-r1,2026-12-26,coffee_shops,coffee_shop,What is the phone number for Cour di Cafe on Market Street in Philadelphia?,phone,natural,stable,philadelphia
+633cfe56bc22,2026-12-26-r1,2026-12-26,coffee_shops,coffee_shop,What is the phone number for Petit Ami on Johnston Street in Vancouver?,phone,natural,stable,vancouver
+9dd97a598a1e,2026-12-26-r1,2026-12-26,coffee_shops,coffee_shop,"What is the official website of Mousse, the coffee shop in Paris?",website,natural,stable,paris
+dce3ed40c671,2026-12-26-r1,2026-12-26,coffee_shops,coffee_shop,Which coffee shop is located at 2050 South Lamar Boulevard in Austin?,name,natural,stable,austin
+098775c09458,2026-12-26-r1,2026-12-26,grocery_produce,grocery_store,What is the street address of the grocery store Rittenhouse Market in Philadelphia?,address,natural,fresh,philadelphia
+6dd3dadd53d3,2026-12-26-r1,2026-12-26,grocery_produce,grocery_store,"What is the official website of Vegan Supply, the grocery store in Vancouver?",website,natural,fresh,vancouver
+072949968f5b,2026-12-26-r1,2026-12-26,grocery_produce,grocery_store,What is the phone number for Homnès : Shampoings Solides on Rue Charlemagne in Paris?,phone,natural,stable,paris
+fdef583412ec,2026-12-26-r1,2026-12-26,grocery_produce,grocery_store,Which grocery store is located at 4600 Mueller Boulevard in Austin?,name,natural,stable,austin
+70fc41b07366,2026-12-26-r1,2026-12-26,grocery_produce,grocery_store,Which grocery store is located at 812 Justin Lane in Austin?,name,natural,stable,austin
+577b9f95496b,2026-12-26-r1,2026-12-26,grocery_produce,produce_market,"What is the official website of Di Bruno Bros., the produce market in Philadelphia?",website,natural,stable,philadelphia
+48223bdba691,2026-12-26-r1,2026-12-26,bike_trails,bike_path,How long is the Beach Avenue bike trail near Vancouver?,length,natural,fresh,vancouver
+ca26ebf3b947,2026-12-26-r1,2026-12-26,bike_trails,bike_route,How long is the Réseau Cyclable Olympique de Porte Dorée au Pont Bir Hakeim bike trail near Paris?,length,natural,fresh,paris
+ce9b356e760d,2026-12-26-r1,2026-12-26,bike_trails,bike_path,"Is the Zach Scott Street bike trail near Austin paved, gravel, or dirt?",surface,natural,stable,austin
+ce8e7112feb4,2026-12-26-r1,2026-12-26,bike_trails,bike_path,How long is the Westbank Expressway Trail bike trail near New Orleans?,length,natural,stable,new_orleans
+a1c9b1bc872f,2026-12-26-r1,2026-12-26,bike_trails,bike_path,"Is the Pleasant Valley Road Trail bike trail near Austin paved, gravel, or dirt?",surface,natural,stable,austin
+50ae279e73dd,2026-12-26-r1,2026-12-26,bike_trails,bike_route,How long is the Red Line Parkway Trail bike trail near Austin?,length,natural,stable,austin
+1637cf67dbc2,2026-12-26-r1,2026-12-26,bike_trails,bike_route,How long is the Parc Rives de Seine bike trail near Paris?,length,natural,stable,paris
