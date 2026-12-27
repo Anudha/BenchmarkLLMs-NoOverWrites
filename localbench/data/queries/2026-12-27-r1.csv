@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+649d1dea05c4,2026-12-27-r1,2026-12-27,coffee_shops,coffee_shop,What is the street address of the coffee shop Mofer Coffee in Toronto?,address,natural,fresh,toronto
+e4f23cdb1ac9,2026-12-27-r1,2026-12-27,coffee_shops,coffee_shop,"What is the official website of Fab's Donuts, the coffee shop in Toronto?",website,natural,fresh,toronto
+416f0dde8c7a,2026-12-27-r1,2026-12-27,coffee_shops,coffee_shop,What is the phone number for Highlands Cork and Coffee on West 32nd Avenue in Denver?,phone,natural,stable,denver
+9c8f80680be7,2026-12-27-r1,2026-12-27,coffee_shops,coffee_shop,Which coffee shop is located at 5 Wallich Street in Singapore?,name,natural,stable,singapore
+0e56815c91a6,2026-12-27-r1,2026-12-27,coffee_shops,coffee_shop,Which coffee shop is located at 695 East Louisiana Avenue in Denver?,name,natural,stable,denver
+66ed27a0d711,2026-12-27-r1,2026-12-27,coffee_shops,coffee_shop,What is the street address of the coffee shop Almond Butterfly in Toronto?,address,natural,stable,toronto
+917edf36410e,2026-12-27-r1,2026-12-27,coffee_shops,coffee_shop,"What is the official website of Alana's Coffee Roasters, the coffee shop in Los Angeles?",website,natural,stable,los_angeles
+22e3bdd80743,2026-12-27-r1,2026-12-27,grocery_produce,grocery_store,"What is the official website of Great Wall Supermarket, the grocery store in Denver?",website,natural,fresh,denver
+5318e5b13dc8,2026-12-27-r1,2026-12-27,grocery_produce,grocery_store,What is the phone number for Vegan Supply on East Pender Street in Vancouver?,phone,natural,fresh,vancouver
+65181d91e795,2026-12-27-r1,2026-12-27,grocery_produce,produce_market,What is the street address of the produce market Boston Microgreens in South Boston?,address,natural,stable,boston
+261dc43f020a,2026-12-27-r1,2026-12-27,grocery_produce,grocery_store,Which grocery store is located at 609 Granville Street in Vancouver?,name,natural,stable,vancouver
+1a33d94b260a,2026-12-27-r1,2026-12-27,grocery_produce,produce_market,What is the phone number for Karma Food Cooperative on Palmerston Avenue in Toronto?,phone,natural,stable,toronto
+1f1d74b0e89d,2026-12-27-r1,2026-12-27,grocery_produce,grocery_store,Which grocery store is located at 2080 Hillhurst Avenue in Los Angeles?,name,natural,stable,los_angeles
+91a131f5029e,2026-12-27-r1,2026-12-27,bike_trails,bike_route,How long is the Waterfront Road Bikeway bike trail near Vancouver?,length,natural,fresh,vancouver
+fc593c688341,2026-12-27-r1,2026-12-27,bike_trails,bike_path,"Is the Los Angeles River Bike Path bike trail near Los Angeles paved, gravel, or dirt?",surface,natural,fresh,los_angeles
+2b47a42570ae,2026-12-27-r1,2026-12-27,bike_trails,bike_route,How long is the Denver D12 bike trail near Denver?,length,natural,stable,denver
+baf4c0b0ff7d,2026-12-27-r1,2026-12-27,bike_trails,bike_path,"Is the Seaside Greenway - False Creek North bike trail near Vancouver paved, gravel, or dirt?",surface,natural,stable,vancouver
+6999709b1477,2026-12-27-r1,2026-12-27,bike_trails,bike_route,How long is the Richards Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
+e81238f1b407,2026-12-27-r1,2026-12-27,bike_trails,bike_route,How long is the Denver D3 bike trail near Denver?,length,natural,stable,denver
+c303716c302a,2026-12-27-r1,2026-12-27,bike_trails,bike_path,"Is the Lakewood Gulch Trail bike trail near Denver paved, gravel, or dirt?",surface,natural,stable,denver
