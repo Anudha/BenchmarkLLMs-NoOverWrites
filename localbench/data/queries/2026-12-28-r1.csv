@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+8016b4e9d71d,2026-12-28-r1,2026-12-28,coffee_shops,coffee_shop,Which coffee shop is located at 3213 West McGraw Street in Seattle?,name,natural,fresh,seattle
+1bd60d8b4038,2026-12-28-r1,2026-12-28,coffee_shops,coffee_shop,"What is the official website of Broadcast Coffee, the coffee shop in Seattle?",website,natural,fresh,seattle
+2e630e640e2d,2026-12-28-r1,2026-12-28,coffee_shops,coffee_shop,What is the street address of the coffee shop LambShoppe in Denver?,address,natural,stable,denver
+f8d00a59b6f9,2026-12-28-r1,2026-12-28,coffee_shops,coffee_shop,What is the street address of the coffee shop Perfecto Cafe in Vancouver?,address,natural,stable,vancouver
+cc8c37db998e,2026-12-28-r1,2026-12-28,coffee_shops,coffee_shop,"What is the official website of Cuppacoffee, the coffee shop in Boston?",website,natural,stable,boston
+4670b9620db4,2026-12-28-r1,2026-12-28,coffee_shops,coffee_shop,What is the phone number for Paper Son at Soon and Soon on Grant Avenue in San Francisco?,phone,natural,stable,san_francisco
+5700e03b7fce,2026-12-28-r1,2026-12-28,grocery_produce,grocery_store,Which grocery store is located at 4416 Fremont Avenue North in Seattle?,name,natural,fresh,seattle
+f7ad4c6b2e89,2026-12-28-r1,2026-12-28,grocery_produce,grocery_store,"What is the official website of Great Wall Supermarket, the grocery store in Denver?",website,natural,fresh,denver
+0bd88b186f67,2026-12-28-r1,2026-12-28,grocery_produce,grocery_store,What is the street address of the grocery store ABURI Market in Vancouver?,address,natural,stable,vancouver
+a5249d97a29e,2026-12-28-r1,2026-12-28,grocery_produce,grocery_store,What is the phone number for Honest to Goodness on McEvoy Street in Sydney?,phone,natural,stable,sydney
+5c14a3de0fa1,2026-12-28-r1,2026-12-28,grocery_produce,grocery_store,What is the street address of the grocery store Park Hill Supermarket in Denver?,address,natural,stable,denver
+c0b128aa63d6,2026-12-28-r1,2026-12-28,grocery_produce,grocery_store,Which grocery store is located at 2815 Diamond Street in San Francisco?,name,natural,stable,san_francisco
+d2c5388fb7d2,2026-12-28-r1,2026-12-28,grocery_produce,grocery_store,What is the phone number for Foodie's Market on West Broadway in Boston?,phone,natural,stable,boston
+db32870e31a4,2026-12-28-r1,2026-12-28,bike_trails,bike_path,How long is the Vassar Street bike trail near Boston?,length,natural,fresh,boston
+349dca435dd3,2026-12-28-r1,2026-12-28,bike_trails,bike_path,"Is the Lawrence Street bike trail near Denver paved, gravel, or dirt?",surface,natural,fresh,denver
+2f6210367202,2026-12-28-r1,2026-12-28,bike_trails,bike_route,How long is the Lake Merced Bike Path bike trail near San Francisco?,length,natural,stable,san_francisco
+74c36ca98290,2026-12-28-r1,2026-12-28,bike_trails,bike_route,How long is the Yukon Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
+dda11719edd1,2026-12-28-r1,2026-12-28,bike_trails,bike_route,How long is the King St.- Judkins Park Greenway bike trail near Seattle?,length,natural,stable,seattle
+1eb0770a83b9,2026-12-28-r1,2026-12-28,bike_trails,bike_route,How long is the Wedgwood Greenway bike trail near Seattle?,length,natural,stable,seattle
+a21d192aae32,2026-12-28-r1,2026-12-28,bike_trails,bike_route,How long is the Denver D2 bike trail near Denver?,length,natural,stable,denver
