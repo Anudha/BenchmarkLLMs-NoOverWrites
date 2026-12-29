@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+cd459691d109,2026-12-29-r1,2026-12-29,coffee_shops,coffee_shop,What is the street address of the coffee shop Sunrise Deli in San Francisco?,address,natural,fresh,san_francisco
+3d91200a1222,2026-12-29-r1,2026-12-29,coffee_shops,coffee_shop,Which coffee shop is located at 1202 North Alvarado Street in Los Angeles?,name,natural,fresh,los_angeles
+0a9d2e3b54ff,2026-12-29-r1,2026-12-29,coffee_shops,coffee_shop,"What is the official website of Off the Tracks, the coffee shop in Vancouver?",website,natural,stable,vancouver
+05a199f1a970,2026-12-29-r1,2026-12-29,coffee_shops,coffee_shop,What is the phone number for Noe Cafe on Sanchez Street in San Francisco?,phone,natural,stable,san_francisco
+83d99bbbd23f,2026-12-29-r1,2026-12-29,coffee_shops,coffee_shop,"What is the official website of Farley's, the coffee shop in San Francisco?",website,natural,stable,san_francisco
+88423fef62ff,2026-12-29-r1,2026-12-29,coffee_shops,coffee_shop,Which coffee shop is located at 154 East 8th Avenue in Vancouver?,name,natural,stable,vancouver
+939fbaa1bb91,2026-12-29-r1,2026-12-29,coffee_shops,coffee_shop,What is the street address of the coffee shop Roy’s Station in San Jose?,address,natural,stable,san_jose
+f4ab2ba748ae,2026-12-29-r1,2026-12-29,grocery_produce,grocery_store,"What is the official website of Vegan Supply, the grocery store in Vancouver?",website,natural,fresh,vancouver
+605a1a586e7a,2026-12-29-r1,2026-12-29,grocery_produce,grocery_store,Which grocery store is located at 860 Divisadero Street in San Francisco?,name,natural,fresh,san_francisco
+4cac5368e61c,2026-12-29-r1,2026-12-29,grocery_produce,grocery_store,What is the street address of the grocery store Little Tokyo Market Place in Los Angeles?,address,natural,stable,los_angeles
+5845cd3f8beb,2026-12-29-r1,2026-12-29,grocery_produce,grocery_store,What is the phone number for Koshco Superstore on West Pico Boulevard in Los Angeles?,phone,natural,stable,los_angeles
+c2704273f32a,2026-12-29-r1,2026-12-29,grocery_produce,grocery_store,What is the phone number for Big Saver Foods on N Broadway in Los Angeles?,phone,natural,stable,los_angeles
+97d8b88d8191,2026-12-29-r1,2026-12-29,grocery_produce,grocery_store,Which grocery store is located at #B1-25 Chinatown Point in Singapore?,name,natural,stable,singapore
+0de950de5e61,2026-12-29-r1,2026-12-29,grocery_produce,grocery_store,"What is the official website of Fujiya, the grocery store in Vancouver?",website,natural,stable,vancouver
+27a13e7fb99e,2026-12-29-r1,2026-12-29,bike_trails,bike_path,How long is the Townsend Street bike trail near San Francisco?,length,natural,fresh,san_francisco
+ea19e3a46638,2026-12-29-r1,2026-12-29,bike_trails,bike_route,How long is the San Mateo North South Bicycle Route bike trail near San Francisco?,length,natural,fresh,san_francisco
+6d839e328e17,2026-12-29-r1,2026-12-29,bike_trails,bike_route,How long is the Haro Bikeway bike trail near Vancouver?,length,natural,stable,vancouver
+3905a918726d,2026-12-29-r1,2026-12-29,bike_trails,bike_route,How long is the Guadalupe River Trail bike trail near San Jose?,length,natural,stable,san_jose
+8947d7731934,2026-12-29-r1,2026-12-29,bike_trails,bike_route,How long is the Seaside Greenway bike trail near Vancouver?,length,natural,stable,vancouver
+44c1c7b9b369,2026-12-29-r1,2026-12-29,bike_trails,bike_route,How long is the Los Gatos Creek Trail bike trail near San Jose?,length,natural,stable,san_jose
