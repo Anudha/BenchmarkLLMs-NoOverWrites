@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+0ac32335eaf2,2026-12-30-r1,2026-12-30,coffee_shops,coffee_shop,"What is the official website of Little Boat Bagels, the coffee shop in Seattle?",website,natural,fresh,seattle
+30f606d0b4e4,2026-12-30-r1,2026-12-30,coffee_shops,coffee_shop,What is the street address of the coffee shop Coeur Coffee Roasters in Paris?,address,natural,fresh,paris
+cde8967bb873,2026-12-30-r1,2026-12-30,coffee_shops,coffee_shop,Which coffee shop is located at 86 Rue d'Aboukir in Paris?,name,natural,stable,paris
+f1c41504dfe8,2026-12-30-r1,2026-12-30,coffee_shops,coffee_shop,What is the street address of the coffee shop Top Dead Center in Seattle?,address,natural,stable,seattle
+2dafcb57059a,2026-12-30-r1,2026-12-30,coffee_shops,coffee_shop,Which coffee shop is located at 518 North 85th Street in Seattle?,name,natural,stable,seattle
+31b9687c34aa,2026-12-30-r1,2026-12-30,coffee_shops,coffee_shop,What is the phone number for Sunny Girl on Commercial Street in Boston?,phone,natural,stable,boston
+533eb5482865,2026-12-30-r1,2026-12-30,grocery_produce,grocery_store,What is the phone number for Marketime Foods on Fremont Avenue North in Seattle?,phone,natural,fresh,seattle
+6a03deeb6b80,2026-12-30-r1,2026-12-30,grocery_produce,grocery_store,Which grocery store is located at 711¼ New High Street in Los Angeles?,name,natural,fresh,los_angeles
+ae3435d1e069,2026-12-30-r1,2026-12-30,grocery_produce,grocery_store,"What is the official website of California Marketplace, the grocery store in Los Angeles?",website,natural,stable,los_angeles
+bf79c329b63d,2026-12-30-r1,2026-12-30,grocery_produce,grocery_store,What is the street address of the grocery store Mayuri International Foods in Seattle?,address,natural,stable,seattle
+846625c13d7b,2026-12-30-r1,2026-12-30,grocery_produce,grocery_store,What is the phone number for Bert's Red Apple Market on 41st Avenue East in Seattle?,phone,natural,stable,seattle
+7f8cd3667c3a,2026-12-30-r1,2026-12-30,grocery_produce,grocery_store,Which grocery store is located at 333 South Alameda Street in Los Angeles?,name,natural,stable,los_angeles
+95f5ef290782,2026-12-30-r1,2026-12-30,grocery_produce,grocery_store,What is the street address of the grocery store Natural Foods in Toronto?,address,natural,stable,toronto
+88bca93a8054,2026-12-30-r1,2026-12-30,bike_trails,bike_route,How long is the SR 520 Trail bike trail near Seattle?,length,natural,fresh,seattle
+f4b7f98f1c3e,2026-12-30-r1,2026-12-30,bike_trails,bike_route,Which bike trail runs from Le Mesnil-Aubry to Arpajon near Paris?,name,natural,fresh,paris
+bf5c6dfa8db9,2026-12-30-r1,2026-12-30,bike_trails,bike_route,How long is the Duwamish Trail bike trail near Seattle?,length,natural,stable,seattle
+16521fc2a5d1,2026-12-30-r1,2026-12-30,bike_trails,bike_route,How long is the Bayview Cycle Path bike trail near Toronto?,length,natural,stable,toronto
+ffdc0e6224d0,2026-12-30-r1,2026-12-30,bike_trails,bike_route,How long is the Richmond Street bike trail near Toronto?,length,natural,stable,toronto
+e141d9c483a4,2026-12-30-r1,2026-12-30,bike_trails,bike_route,How long is the Réseau Cyclable Olympique Gallieni à Étoile bike trail near Paris?,length,natural,stable,paris
+7366baca6367,2026-12-30-r1,2026-12-30,bike_trails,bike_route,How long is the Dearborn PBL bike trail near Seattle?,length,natural,stable,seattle
