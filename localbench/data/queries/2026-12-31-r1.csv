@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+0824ef7e4ce6,2026-12-31-r1,2026-12-31,coffee_shops,coffee_shop,What is the street address of the coffee shop Cuongs Creative Market in Berlin?,address,natural,fresh,berlin
+c95f4442407d,2026-12-31-r1,2026-12-31,coffee_shops,coffee_shop,"What is the official website of Fufú Café, the coffee shop in Vancouver?",website,natural,fresh,vancouver
+6c833c16d1f0,2026-12-31-r1,2026-12-31,coffee_shops,coffee_shop,Which coffee shop is located at 475 Northwest 14th Avenue in Portland?,name,natural,stable,portland
+caf5f1fdac42,2026-12-31-r1,2026-12-31,coffee_shops,coffee_shop,What is the phone number for luzia on Oranienstraße in Berlin?,phone,natural,stable,berlin
+d6e379afd420,2026-12-31-r1,2026-12-31,coffee_shops,coffee_shop,Which coffee shop is located at 1308 Burrard Street in Vancouver?,name,natural,stable,vancouver
+5d1c5bc92c57,2026-12-31-r1,2026-12-31,coffee_shops,coffee_shop,What is the street address of the coffee shop Water Avenue Coffee in Portland?,address,natural,stable,portland
+a3ee73a7d872,2026-12-31-r1,2026-12-31,coffee_shops,coffee_shop,What is the phone number for inBtwn Cafe on Hornby Street in Vancouver?,phone,natural,stable,vancouver
+9373f38f9889,2026-12-31-r1,2026-12-31,grocery_produce,grocery_store,Which grocery store is located at 250 East Pender Street in Vancouver?,name,natural,fresh,vancouver
+d7ab333dbdd0,2026-12-31-r1,2026-12-31,grocery_produce,grocery_store,What is the phone number for Centro Italia on Greifswalder Straße in Berlin?,phone,natural,stable,berlin
+5bd6a07eb914,2026-12-31-r1,2026-12-31,grocery_produce,grocery_store,What is the street address of the grocery store Le Retour à la Terre Rive Gauche in Paris?,address,natural,stable,paris
+487cc699dc44,2026-12-31-r1,2026-12-31,grocery_produce,produce_market,"What is the official website of Karma Food Cooperative, the produce market in Toronto?",website,natural,stable,toronto
+0f6059d3f873,2026-12-31-r1,2026-12-31,grocery_produce,grocery_store,"What is the official website of People's Food Co-op, the grocery store in Portland?",website,natural,stable,portland
+81b547a2123e,2026-12-31-r1,2026-12-31,grocery_produce,grocery_store,Which grocery store is located at 1 Edgewater Drive in Toronto?,name,natural,stable,toronto
+c581982b04c3,2026-12-31-r1,2026-12-31,grocery_produce,grocery_store,What is the phone number for Queen Supermarket Convenience on Queen Street West in Toronto?,phone,natural,stable,toronto
+de0e8acd33f3,2026-12-31-r1,2026-12-31,bike_trails,bike_route,What is the official website for the RR1: Wannsee-Route bike trail near Berlin?,website,natural,fresh,berlin
+1c6d75c159a8,2026-12-31-r1,2026-12-31,bike_trails,bike_route,How long is the Réseau Cyclable Olympique de Porte de Clignancourt à Bastille bike trail near Paris?,length,natural,fresh,paris
+2115e4e934f7,2026-12-31-r1,2026-12-31,bike_trails,bike_path,"Is the Rue du Faubourg Saint-Antoine bike trail near Paris paved, gravel, or dirt?",surface,natural,stable,paris
+0706b73e8677,2026-12-31-r1,2026-12-31,bike_trails,bike_route,How long is the Bastille - République par Amelot bike trail near Paris?,length,natural,stable,paris
+6abdc3742488,2026-12-31-r1,2026-12-31,bike_trails,bike_path,"Is the Richards Street bike trail near Vancouver paved, gravel, or dirt?",surface,natural,stable,vancouver
+792eadb33ab8,2026-12-31-r1,2026-12-31,bike_trails,bike_route,How long is the Pettygrove Neighborhood Greenway bike trail near Portland?,length,natural,stable,portland
