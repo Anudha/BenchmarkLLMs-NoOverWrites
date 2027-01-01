@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+534ea21f0181,2027-01-01-r1,2027-01-01,coffee_shops,coffee_shop,Which coffee shop is located at 4 Mansteinstraße in Berlin?,name,natural,fresh,berlin
+9d958823ab3e,2027-01-01-r1,2027-01-01,coffee_shops,coffee_shop,What is the street address of the coffee shop Little Canal in New York?,address,natural,fresh,new_york
+85ba62257c6d,2027-01-01-r1,2027-01-01,coffee_shops,coffee_shop,"What is the official website of Three Legged Cat, the coffee shop in Brooklyn?",website,natural,stable,new_york
+eeccd1920fad,2027-01-01-r1,2027-01-01,coffee_shops,coffee_shop,What is the street address of the coffee shop Copper + Straw in Dublin?,address,natural,stable,dublin
+54713f08fea0,2027-01-01-r1,2027-01-01,coffee_shops,coffee_shop,"What is the official website of Kafka's Coffee, the coffee shop in Vancouver?",website,natural,stable,vancouver
+a059b1626e29,2027-01-01-r1,2027-01-01,coffee_shops,coffee_shop,What is the phone number for Da Capo on Columbus Avenue in New York?,phone,natural,stable,new_york
+821c0eb45769,2027-01-01-r1,2027-01-01,coffee_shops,coffee_shop,What is the phone number for Tiamo on Lygon Street in Melbourne?,phone,natural,stable,melbourne
+18cd910fd1e1,2027-01-01-r1,2027-01-01,grocery_produce,grocery_store,What is the street address of the grocery store Partridges in London?,address,natural,fresh,london
+45693fd94fb6,2027-01-01-r1,2027-01-01,grocery_produce,grocery_store,Which grocery store is located at 138 East 14th Street in New York?,name,natural,fresh,new_york
+5e376998275d,2027-01-01-r1,2027-01-01,grocery_produce,produce_market,What is the phone number for Sara Foods on Hereford Road in London?,phone,natural,stable,london
+0d96bc68c479,2027-01-01-r1,2027-01-01,grocery_produce,grocery_store,"What is the official website of Grand Bazaar Food, the grocery store in Cliffside Park?",website,natural,stable,new_york
+e081db15fc69,2027-01-01-r1,2027-01-01,grocery_produce,grocery_store,"What is the official website of Trade Fair #1, the grocery store in Astoria?",website,natural,stable,new_york
+9b84e01ab78c,2027-01-01-r1,2027-01-01,grocery_produce,produce_market,What is the phone number for The Garden Basket on Stratford Road in London?,phone,natural,stable,london
+463c54ddf390,2027-01-01-r1,2027-01-01,grocery_produce,grocery_store,What is the street address of the grocery store Oriental Emporium in Dublin?,address,natural,stable,dublin
+4ebd0525f5e5,2027-01-01-r1,2027-01-01,bike_trails,bike_route,How long is the RR2 - Gatow-Route bike trail near Berlin?,length,natural,fresh,berlin
+686620ed4b09,2027-01-01-r1,2027-01-01,bike_trails,bike_route,"What is the official website for the Industriekultur Berlin Radroute 1 ""Warmes Licht und kühles Bier"" bike trail near Berlin?",website,natural,fresh,berlin
+bb64dc77cccc,2027-01-01-r1,2027-01-01,bike_trails,bike_route,Which bike trail runs from Skillman Avenue to 50th Avenue near New York?,name,natural,stable,new_york
+721e6ad308d3,2027-01-01-r1,2027-01-01,bike_trails,bike_route,How long is the Meserole/South 4th Street bike trail near New York?,length,natural,stable,new_york
+e41fb667daf9,2027-01-01-r1,2027-01-01,bike_trails,bike_route,How long is the Manhattan / Throop bike trail near New York?,length,natural,stable,new_york
+e3df6a041287,2027-01-01-r1,2027-01-01,bike_trails,bike_path,"Is the SB Stanley Park Causeway Bike Route bike trail near Vancouver paved, gravel, or dirt?",surface,natural,stable,vancouver
