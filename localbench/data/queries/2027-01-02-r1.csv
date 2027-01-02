@@ -1,0 +1,21 @@
+query_id,run_id,date,vertical,category,query,field,style,bucket,city
+e67bb6648afd,2027-01-02-r1,2027-01-02,coffee_shops,coffee_shop,Which coffee shop is located at 69 Weteringschans in Amsterdam?,name,natural,fresh,amsterdam
+00a8dabe33c0,2027-01-02-r1,2027-01-02,coffee_shops,coffee_shop,What is the street address of the coffee shop Mawi Cafe in London?,address,natural,fresh,london
+ab4431d96e43,2027-01-02-r1,2027-01-02,coffee_shops,coffee_shop,"What is the official website of Bar Italia, the coffee shop in London?",website,natural,stable,london
+b06b5f714821,2027-01-02-r1,2027-01-02,coffee_shops,coffee_shop,What is the phone number for Dialog Café at Sun Rose Hotel on Sunset Boulevard in West Hollywood?,phone,natural,stable,los_angeles
+3e71fe6915f4,2027-01-02-r1,2027-01-02,coffee_shops,coffee_shop,"What is the official website of Chapter 72, the coffee shop in London?",website,natural,stable,london
+3799920c8186,2027-01-02-r1,2027-01-02,coffee_shops,coffee_shop,What is the street address of the coffee shop Taste Texture in Sydney?,address,natural,stable,sydney
+7e1a70a1aef4,2027-01-02-r1,2027-01-02,coffee_shops,coffee_shop,Which coffee shop is located at 24 Little Bourke Street in Melbourne?,name,natural,stable,melbourne
+7dad4cea4996,2027-01-02-r1,2027-01-02,grocery_produce,grocery_store,"What is the official website of Sterk, the grocery store in Amsterdam?",website,natural,fresh,amsterdam
+be5ea735410f,2027-01-02-r1,2027-01-02,grocery_produce,grocery_store,Which grocery store is located at 4845 Morrison Road in Denver?,name,natural,fresh,denver
+f1cb28b08296,2027-01-02-r1,2027-01-02,grocery_produce,grocery_store,What is the street address of the grocery store Los Dos Toros in Denver?,address,natural,stable,denver
+9e92b8d08d69,2027-01-02-r1,2027-01-02,grocery_produce,grocery_store,What is the phone number for Honest to Goodness on McEvoy Street in Sydney?,phone,natural,stable,sydney
+317e7306ec26,2027-01-02-r1,2027-01-02,grocery_produce,grocery_store,Which grocery store is located at 2-5 Duke of York Square in London?,name,natural,stable,london
+d64d93a711b4,2027-01-02-r1,2027-01-02,grocery_produce,farm_stand,What is the street address of the farm stand Grow & Go Co in Los Angeles?,address,natural,stable,los_angeles
+d8a26fb0216f,2027-01-02-r1,2027-01-02,grocery_produce,grocery_store,"What is the official website of Greensmiths, the grocery store in London?",website,natural,stable,london
+59db7fac2638,2027-01-02-r1,2027-01-02,bike_trails,bike_path,How long is the Arapahoe Street bike trail near Denver?,length,natural,fresh,denver
+684c53d47ac7,2027-01-02-r1,2027-01-02,bike_trails,bike_route,Which organization operates or maintains the City Cycle Network bike trail near Sydney?,operator,natural,fresh,sydney
+b877625ee075,2027-01-02-r1,2027-01-02,bike_trails,bike_route,How long is the Kingsford to Centennial Park Cycleway Section 3 bike trail near Sydney?,length,natural,stable,sydney
+8c5625d4e0b8,2027-01-02-r1,2027-01-02,bike_trails,bike_path,"Is the Main Yarra Trail Capital City Trail bike trail near Melbourne paved, gravel, or dirt?",surface,natural,stable,melbourne
+bbc2f0cfa56b,2027-01-02-r1,2027-01-02,bike_trails,bike_path,"Is the Ringdijk bike trail near Amsterdam paved, gravel, or dirt?",surface,natural,stable,amsterdam
+0353649655a7,2027-01-02-r1,2027-01-02,bike_trails,bike_route,How long is the Westholme bike trail near Los Angeles?,length,natural,stable,los_angeles
